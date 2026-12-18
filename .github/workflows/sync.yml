@@ -1,0 +1,68 @@
+# ossalt.jp のオープンデータ（CC BY 4.0）を毎日取り込む。
+# 中身は ossalt.jp 側（noriyuki1113/ossalt-new の src/lib/open-data.ts）で作り、ここでは置き換えるだけ。
+# このファイルは MIT ライセンス（LICENSE-CODE）。
+name: ossalt.jp から取り込む
+
+on:
+  schedule:
+    - cron: "30 22 * * *" # 毎日 7:30（日本時間）。ossalt.jp の日次更新のあと
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: ダウンロード
+        run: |
+          set -euo pipefail
+          BASE="https://ossalt.jp/api/v1/open-data"
+          mkdir -p "$RUNNER_TEMP/dl"
+          for f in tools.json tools.csv categories.json README.md; do
+            curl -fsSL --retry 3 --retry-delay 10 --max-time 60 -A "awesome-oss-alternatives-ja-sync" \
+              "$BASE/$f" -o "$RUNNER_TEMP/dl/$f"
+          done
+
+      - name: 中身の確認（壊れたファイル・空のデータで上書きしない）
+        run: |
+          node -e '
+            const fs = require("fs");
+            const dir = process.env.RUNNER_TEMP + "/dl/";
+            const tools = JSON.parse(fs.readFileSync(dir + "tools.json", "utf8"));
+            const cats = JSON.parse(fs.readFileSync(dir + "categories.json", "utf8"));
+            const csv = fs.readFileSync(dir + "tools.csv", "utf8").trimEnd().split("\n");
+            const readme = fs.readFileSync(dir + "README.md", "utf8");
+            const problems = [];
+            if (tools.license?.id !== "CC-BY-4.0") problems.push("tools.json のライセンスが CC-BY-4.0 ではない");
+            if (!Array.isArray(tools.tools) || tools.tools.length !== tools.count) problems.push("tools.json の件数が合わない");
+            if (tools.count < 100) problems.push(`件数が少なすぎる（${tools.count}件）`);
+            if (!csv[0].startsWith("id,name,")) problems.push("tools.csv の見出しが違う");
+            if (!Array.isArray(cats.categories) || cats.categories.length < 5) problems.push("categories.json が空に近い");
+            if (!readme.startsWith("# ") || !readme.includes("CC BY 4.0")) problems.push("README.md の形が違う");
+            if (problems.length) { console.error(problems.join("\n")); process.exit(1); }
+            console.log(`OK: ${tools.count}件、カテゴリ ${cats.categories.length}件、CSV ${csv.length - 1}行`);
+          '
+
+      - name: 置き換えてコミット
+        run: |
+          set -euo pipefail
+          mkdir -p data
+          cp "$RUNNER_TEMP/dl/tools.json" "$RUNNER_TEMP/dl/tools.csv" "$RUNNER_TEMP/dl/categories.json" data/
+          cp "$RUNNER_TEMP/dl/README.md" README.md
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data
+          if git diff --cached --quiet; then
+            echo "更新なし"
+          else
+            git commit -m "data: ossalt.jp から更新 $(date -u +%Y-%m-%d)"
+            git push
+          fi

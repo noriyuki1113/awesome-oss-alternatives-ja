@@ -1,0 +1,220 @@
+{
+ "name": "ossalt.jp オープンデータ：SaaSの代わりになるオープンソース",
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
+ },
+ "attribution": "このデータを使うときは「出典: ossalt.jp（https://ossalt.jp/）」のように出典を示してください。",
+ "homepage": "https://ossalt.jp/",
+ "repository": "https://github.com/noriyuki1113/awesome-oss-alternatives-ja",
+ "null_means": "null は「取得できていない・確認できていない」という意味です。「非対応」「無い」という意味ではありません。",
+ "disclaimer": "GitHubの公開データとリポジトリの自動調査に基づく参考情報で、正確さは保証しません。各ソフトウェアのライセンスは、このデータのライセンスとは別です。導入前に各プロジェクトの公式情報を確認してください。",
+ "updated_at": "2026-12-17T21:39:44.495Z",
+ "count": 29,
+ "categories": [
+  {
+   "slug": "note-docs",
+   "name_ja": "ノート・ドキュメント",
+   "description_ja": "社内Wikiやドキュメント共有を自前で運用するためのツール。",
+   "count": 32,
+   "ossalt_url": "https://ossalt.jp/categories/note-docs/"
+  },
+  {
+   "slug": "communication",
+   "name_ja": "チャット・コミュニケーション",
+   "description_ja": "SlackやTeamsの代わりに、社内チャットを自社サーバで動かす。",
+   "count": 13,
+   "ossalt_url": "https://ossalt.jp/categories/communication/"
+  },
+  {
+   "slug": "project",
+   "name_ja": "プロジェクト管理",
+   "description_ja": "タスク管理・課題管理を自前で。日本のチームの運用にも合わせやすい。",
+   "count": 13,
+   "ossalt_url": "https://ossalt.jp/categories/project/"
+  },
+  {
+   "slug": "database",
+   "name_ja": "データベース・表作成",
+   "description_ja": "Airtableのような表形式のデータ管理を、社内に置く。",
+   "count": 10,
+   "ossalt_url": "https://ossalt.jp/categories/database/"
+  },
+  {
+   "slug": "cms",
+   "name_ja": "CMS・コンテンツ管理",
+   "description_ja": "コーポレートサイトやブログの裏側を自前で持つ。",
+   "count": 7,
+   "ossalt_url": "https://ossalt.jp/categories/cms/"
+  },
+  {
+   "slug": "analytics",
+   "name_ja": "アクセス解析・プロダクト分析",
+   "description_ja": "Cookieに依存せず、計測データを自社に留める。",
+   "count": 13,
+   "ossalt_url": "https://ossalt.jp/categories/analytics/"
+  },
+  {
+   "slug": "observability",
+   "name_ja": "監視・エラー追跡",
+   "description_ja": "障害の検知と原因追跡を、外部サービスに依存せず行う。",
+   "count": 18,
+   "ossalt_url": "https://ossalt.jp/categories/observability/"
+  },
+  {
+   "slug": "security",
+   "name_ja": "認証・パスワード管理",
+   "description_ja": "ID基盤とパスワード保管庫。ここは自前運用の効果が大きい領域。",
+   "count": 28,
+   "ossalt_url": "https://ossalt.jp/categories/security/"
+  },
+  {
+   "slug": "devtools",
+   "name_ja": "開発・デプロイ基盤",
+   "description_ja": "Gitホスティング、デプロイ、バックエンド。開発の土台を自前で。",
+   "count": 46,
+   "ossalt_url": "https://ossalt.jp/categories/devtools/"
+  },
+  {
+   "slug": "automation",
+   "name_ja": "業務自動化",
+   "description_ja": "Zapier的な連携を、実行回数を気にせず使う。",
+   "count": 12,
+   "ossalt_url": "https://ossalt.jp/categories/automation/"
+  },
+  {
+   "slug": "files",
+   "name_ja": "ファイル管理・写真",
+   "description_ja": "クラウドストレージと写真のバックアップを、自分のディスクに。",
+   "count": 17,
+   "ossalt_url": "https://ossalt.jp/categories/files/"
+  },
+  {
+   "slug": "design",
+   "name_ja": "デザイン・図解",
+   "description_ja": "ホワイトボードとデザインツール。共同編集を自前で。",
+   "count": 12,
+   "ossalt_url": "https://ossalt.jp/categories/design/"
+  },
+  {
+   "slug": "nocode",
+   "name_ja": "ローコード・BI",
+   "description_ja": "社内ツールとダッシュボードを、少ない工数で内製する。",
+   "count": 7,
+   "ossalt_url": "https://ossalt.jp/categories/nocode/"
+  },
+  {
+   "slug": "marketing",
+   "name_ja": "マーケティング・フォーム",
+   "description_ja": "アンケート、メール配信、流入計測まわり。",
+   "count": 10,
+   "ossalt_url": "https://ossalt.jp/categories/marketing/"
+  },
+  {
+   "slug": "support",
+   "name_ja": "カスタマーサポート",
+   "description_ja": "問い合わせ対応を、外部SaaSに預けず運用する。",
+   "count": 13,
+   "ossalt_url": "https://ossalt.jp/categories/support/"
+  },
+  {
+   "slug": "scheduling",
+   "name_ja": "予約・スケジュール",
+   "description_ja": "面談予約の受付を自前で。ドメインも自分のものにできる。",
+   "count": 4,
+   "ossalt_url": "https://ossalt.jp/categories/scheduling/"
+  },
+  {
+   "slug": "crm",
+   "name_ja": "CRM・営業",
+   "description_ja": "顧客情報は最も外に出したくないデータ。自前運用の価値が大きい。",
+   "count": 6,
+   "ossalt_url": "https://ossalt.jp/categories/crm/"
+  },
+  {
+   "slug": "documents",
+   "name_ja": "PDF・文書処理",
+   "description_ja": "PDFの結合・変換・編集を、外部サービスに送らずに処理する。",
+   "count": 8,
+   "ossalt_url": "https://ossalt.jp/categories/documents/"
+  },
+  {
+   "slug": "office",
+   "name_ja": "オフィス・グループウェア",
+   "description_ja": "文書作成や統合業務の基盤を自前で持つ。既存のSaaSと併用もしやすい。",
+   "count": 7,
+   "ossalt_url": "https://ossalt.jp/categories/office/"
+  },
+  {
+   "slug": "email",
+   "name_ja": "メール",
+   "description_ja": "メールサーバと配信を自前で運用する。ドメインと送信履歴を自分で管理できる。",
+   "count": 9,
+   "ossalt_url": "https://ossalt.jp/categories/email/"
+  },
+  {
+   "slug": "hr",
+   "name_ja": "人事・勤怠・採用",
+   "description_ja": "従業員情報、勤怠、採用の管理を社内に置く。",
+   "count": 5,
+   "ossalt_url": "https://ossalt.jp/categories/hr/"
+  },
+  {
+   "slug": "accounting",
+   "name_ja": "会計・請求書・経費",
+   "description_ja": "請求書の発行や入出金の管理を、外部サービスに預けずに行う。",
+   "count": 14,
+   "ossalt_url": "https://ossalt.jp/categories/accounting/"
+  },
+  {
+   "slug": "legal",
+   "name_ja": "電子契約・法務",
+   "description_ja": "契約の締結と書類の保管を自前で運用する。",
+   "count": 5,
+   "ossalt_url": "https://ossalt.jp/categories/legal/"
+  },
+  {
+   "slug": "backup",
+   "name_ja": "バックアップ",
+   "description_ja": "世代管理と復元を自分でコントロールする。",
+   "count": 5,
+   "ossalt_url": "https://ossalt.jp/categories/backup/"
+  },
+  {
+   "slug": "ai",
+   "name_ja": "AI・LLM基盤",
+   "description_ja": "生成AIを自前のサーバで動かす。入力内容を外部に送らずに使える。",
+   "count": 38,
+   "ossalt_url": "https://ossalt.jp/categories/ai/"
+  },
+  {
+   "slug": "video",
+   "name_ja": "ビデオ会議・配信",
+   "description_ja": "会議と配信の基盤を自前で持つ。参加者数の課金から離れられる。",
+   "count": 18,
+   "ossalt_url": "https://ossalt.jp/categories/video/"
+  },
+  {
+   "slug": "ecommerce",
+   "name_ja": "EC・決済",
+   "description_ja": "自社サイトでの販売と決済を、手数料に縛られずに構築する。",
+   "count": 12,
+   "ossalt_url": "https://ossalt.jp/categories/ecommerce/"
+  },
+  {
+   "slug": "translation",
+   "name_ja": "翻訳",
+   "description_ja": "機密文書を外部APIへ送らずに翻訳する。",
+   "count": 4,
+   "ossalt_url": "https://ossalt.jp/categories/translation/"
+  },
+  {
+   "slug": "seo",
+   "name_ja": "SEO・サイト分析",
+   "description_ja": "検索順位の記録やサイトの監査を、自前の環境で回数を気にせず行う。",
+   "count": 5,
+   "ossalt_url": "https://ossalt.jp/categories/seo/"
+  }
+ ]
+}
