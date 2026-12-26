@@ -10,7 +10,7 @@
  "repository": "https://github.com/noriyuki1113/awesome-oss-alternatives-ja",
  "null_means": "null は「取得できていない・確認できていない」という意味です。「非対応」「無い」という意味ではありません。",
  "disclaimer": "GitHubの公開データとリポジトリの自動調査に基づく参考情報で、正確さは保証しません。各ソフトウェアのライセンスは、このデータのライセンスとは別です。導入前に各プロジェクトの公式情報を確認してください。",
- "updated_at": "2026-12-24T22:21:40.307Z",
+ "updated_at": "2026-12-25T22:20:04.917Z",
  "count": 391,
  "tools": [
   {
@@ -205,13 +205,13 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 163477,
-   "last_commit": "2026-12-21T23:44:40Z",
+   "stars": 163714,
+   "last_commit": "2026-12-25T16:46:39Z",
    "releases_last_12_months": 23,
-   "contributors": 1696,
+   "contributors": 1712,
    "scorecard": null,
    "maintenance": {
-    "score": 92,
+    "score": 100,
     "band": "active",
     "label": "活発"
    }
@@ -344,15 +344,15 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 140123,
-   "last_commit": "2026-12-21T23:54:48Z",
+   "stars": 140698,
+   "last_commit": "2026-12-25T21:20:15Z",
    "releases_last_12_months": 1000,
-   "contributors": 2500,
+   "contributors": 2531,
    "scorecard": null,
    "maintenance": {
-    "score": 85,
-    "band": "active",
-    "label": "活発"
+    "score": 65,
+    "band": "steady",
+    "label": "安定"
    }
   },
   {
@@ -414,10 +414,10 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 136769,
-   "last_commit": "2026-12-21T17:48:15Z",
+   "stars": 137583,
+   "last_commit": "2026-12-25T16:04:18Z",
    "releases_last_12_months": 11,
-   "contributors": 567,
+   "contributors": 568,
    "scorecard": null,
    "maintenance": {
     "score": 100,
@@ -486,10 +486,10 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 116276,
-   "last_commit": "2026-12-21T23:47:02Z",
+   "stars": 116365,
+   "last_commit": "2026-12-25T17:35:43Z",
    "releases_last_12_months": 7,
-   "contributors": 2243,
+   "contributors": 2248,
    "scorecard": 7.1,
    "maintenance": {
     "score": 92,
@@ -691,13 +691,13 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 94795,
+   "stars": 94986,
    "last_commit": "2026-12-03T07:14:18Z",
    "releases_last_12_months": 7,
    "contributors": 295,
    "scorecard": 4,
    "maintenance": {
-    "score": 73,
+    "score": 65,
     "band": "steady",
     "label": "安定"
    }
@@ -761,10 +761,10 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 86813,
-   "last_commit": "2026-12-21T23:25:03Z",
-   "releases_last_12_months": 548,
-   "contributors": 369,
+   "stars": 86923,
+   "last_commit": "2026-12-25T19:04:44Z",
+   "releases_last_12_months": 550,
+   "contributors": 370,
    "scorecard": null,
    "maintenance": {
     "score": 100,
@@ -828,13 +828,13 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 81977,
-   "last_commit": "2026-12-21T23:45:41Z",
+   "stars": 82038,
+   "last_commit": "2026-12-25T20:52:31Z",
    "releases_last_12_months": 15,
-   "contributors": 703,
+   "contributors": 704,
    "scorecard": 8.4,
    "maintenance": {
-    "score": 100,
+    "score": 85,
     "band": "active",
     "label": "活発"
    }
@@ -1002,13 +1002,13 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 78652,
-   "last_commit": "2026-12-21T20:51:26Z",
-   "releases_last_12_months": 104,
-   "contributors": 3275,
+   "stars": 78579,
+   "last_commit": "2026-12-25T17:48:41Z",
+   "releases_last_12_months": 110,
+   "contributors": 3283,
    "scorecard": 7.2,
    "maintenance": {
-    "score": 80,
+    "score": 85,
     "band": "active",
     "label": "活発"
    }
@@ -1269,9 +1269,9 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 68537,
-   "last_commit": "2026-12-21T22:36:37Z",
-   "releases_last_12_months": 79,
+   "stars": 68673,
+   "last_commit": "2026-12-25T10:53:35Z",
+   "releases_last_12_months": 78,
    "contributors": 784,
    "scorecard": null,
    "maintenance": {
@@ -1369,11 +1369,11 @@
    "quick_start": [
     "docker-run"
    ],
-   "stars": 66076,
-   "last_commit": "2026-12-21T15:36:07Z",
+   "stars": 66179,
+   "last_commit": "2026-12-24T13:58:05Z",
    "releases_last_12_months": 87,
-   "contributors": 1173,
-   "scorecard": 6.4,
+   "contributors": 1179,
+   "scorecard": 6.3,
    "maintenance": {
     "score": 92,
     "band": "active",
@@ -1463,7 +1463,7 @@
    "alternative_to": [
     "Linear"
    ],
-   "official_url": "http://plane.so",
+   "official_url": "https://plane.so",
    "github_url": "https://github.com/makeplane/plane",
    "ossalt_url": "https://ossalt.jp/tools/plane/",
    "license": "AGPL-3.0",
@@ -1552,9 +1552,9 @@
     "compose",
     "helm"
    ],
-   "stars": 62521,
-   "last_commit": "2026-12-21T22:23:03Z",
-   "releases_last_12_months": 128,
+   "stars": 62716,
+   "last_commit": "2026-12-25T20:33:46Z",
+   "releases_last_12_months": 129,
    "contributors": 810,
    "scorecard": null,
    "maintenance": {
@@ -1585,13 +1585,13 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 61837,
+   "stars": 61955,
    "last_commit": "2026-12-21T17:57:56Z",
    "releases_last_12_months": 16,
    "contributors": 1316,
    "scorecard": 5.4,
    "maintenance": {
-    "score": 65,
+    "score": 60,
     "band": "steady",
     "label": "安定"
    }
@@ -2371,10 +2371,10 @@
    "quick_start": [
     "docker-run"
    ],
-   "stars": 47776,
-   "last_commit": "2026-12-21T16:46:22Z",
-   "releases_last_12_months": 285,
-   "contributors": 145,
+   "stars": 47839,
+   "last_commit": "2026-12-25T16:19:58Z",
+   "releases_last_12_months": 289,
+   "contributors": 151,
    "scorecard": 4.9,
    "maintenance": {
     "score": 94,
@@ -2469,13 +2469,13 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 47159,
-   "last_commit": "2026-12-21T15:12:11Z",
-   "releases_last_12_months": 16,
+   "stars": 47359,
+   "last_commit": "2026-12-25T04:18:12Z",
+   "releases_last_12_months": 18,
    "contributors": 288,
    "scorecard": 4.8,
    "maintenance": {
-    "score": 100,
+    "score": 92,
     "band": "active",
     "label": "活発"
    }
@@ -2604,9 +2604,9 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 46700,
-   "last_commit": "2026-12-21T23:52:28Z",
-   "releases_last_12_months": 161,
+   "stars": 46825,
+   "last_commit": "2026-12-25T07:02:30Z",
+   "releases_last_12_months": 168,
    "contributors": 1114,
    "scorecard": 8.5,
    "maintenance": {
@@ -2638,15 +2638,15 @@
    },
    "docker": null,
    "quick_start": null,
-   "stars": 46362,
-   "last_commit": "2026-12-21T15:48:18Z",
+   "stars": 46392,
+   "last_commit": "2026-12-22T07:12:02Z",
    "releases_last_12_months": 60,
    "contributors": 617,
    "scorecard": 4.7,
    "maintenance": {
-    "score": 92,
-    "band": "active",
-    "label": "活発"
+    "score": 65,
+    "band": "steady",
+    "label": "安定"
    }
   },
   {
@@ -3044,10 +3044,10 @@
    "quick_start": [
     "helm"
    ],
-   "stars": 41265,
-   "last_commit": "2026-12-21T14:19:30Z",
+   "stars": 41376,
+   "last_commit": "2026-12-25T07:33:50Z",
    "releases_last_12_months": 14,
-   "contributors": 588,
+   "contributors": 591,
    "scorecard": 6.4,
    "maintenance": {
     "score": 100,
@@ -3080,8 +3080,8 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 40930,
-   "last_commit": "2026-12-19T18:02:08Z",
+   "stars": 41039,
+   "last_commit": "2026-12-24T03:44:09Z",
    "releases_last_12_months": 8,
    "contributors": 483,
    "scorecard": null,
@@ -3353,13 +3353,13 @@
     "docker-run",
     "helm"
    ],
-   "stars": 39139,
-   "last_commit": "2026-12-21T17:14:51Z",
+   "stars": 39165,
+   "last_commit": "2026-12-25T14:49:51Z",
    "releases_last_12_months": 7,
    "contributors": 99,
    "scorecard": null,
    "maintenance": {
-    "score": 79,
+    "score": 74,
     "band": "steady",
     "label": "安定"
    }
@@ -3489,15 +3489,15 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 38514,
+   "stars": 38542,
    "last_commit": "2026-12-20T06:51:54Z",
    "releases_last_12_months": 7,
    "contributors": 97,
    "scorecard": null,
    "maintenance": {
-    "score": 60,
-    "band": "steady",
-    "label": "安定"
+    "score": 100,
+    "band": "active",
+    "label": "活発"
    }
   },
   {
@@ -3554,15 +3554,15 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 37947,
-   "last_commit": "2026-12-21T23:38:16Z",
+   "stars": 38032,
+   "last_commit": "2026-12-25T20:24:32Z",
    "releases_last_12_months": 117,
-   "contributors": 1526,
+   "contributors": 1530,
    "scorecard": 5.3,
    "maintenance": {
-    "score": 80,
-    "band": "active",
-    "label": "活発"
+    "score": 74,
+    "band": "steady",
+    "label": "安定"
    }
   },
   {
@@ -3689,13 +3689,13 @@
     "compose",
     "docker-run"
    ],
-   "stars": 36130,
-   "last_commit": "2026-12-21T20:56:07Z",
+   "stars": 36192,
+   "last_commit": "2026-12-25T21:59:24Z",
    "releases_last_12_months": 15,
-   "contributors": 246,
+   "contributors": 245,
    "scorecard": null,
    "maintenance": {
-    "score": 85,
+    "score": 92,
     "band": "active",
     "label": "活発"
    }
@@ -3753,13 +3753,13 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 34762,
-   "last_commit": "2026-12-21T23:34:05Z",
-   "releases_last_12_months": 155,
-   "contributors": 370,
-   "scorecard": 7.9,
+   "stars": 34808,
+   "last_commit": "2026-12-24T18:17:44Z",
+   "releases_last_12_months": 154,
+   "contributors": 371,
+   "scorecard": 8,
    "maintenance": {
-    "score": 100,
+    "score": 92,
     "band": "active",
     "label": "活発"
    }
@@ -3823,15 +3823,15 @@
    "quick_start": [
     "helm"
    ],
-   "stars": 33943,
-   "last_commit": "2026-12-21T23:39:25Z",
+   "stars": 34021,
+   "last_commit": "2026-12-24T10:44:30Z",
    "releases_last_12_months": 8,
-   "contributors": 354,
+   "contributors": 356,
    "scorecard": 6.4,
    "maintenance": {
-    "score": 73,
-    "band": "steady",
-    "label": "安定"
+    "score": 92,
+    "band": "active",
+    "label": "活発"
    }
   },
   {
@@ -3918,13 +3918,13 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 32876,
-   "last_commit": "2026-12-21T21:30:09Z",
-   "releases_last_12_months": 80,
-   "contributors": 222,
+   "stars": 32903,
+   "last_commit": "2026-12-25T19:40:54Z",
+   "releases_last_12_months": 83,
+   "contributors": 223,
    "scorecard": null,
    "maintenance": {
-    "score": 85,
+    "score": 100,
     "band": "active",
     "label": "活発"
    }
@@ -3995,6 +3995,40 @@
    }
   },
   {
+   "id": "flameshot",
+   "name": "Flameshot",
+   "description_ja": "範囲を選んで注釈を付けるスクリーンショット。Linuxで使いやすい。",
+   "category": "design",
+   "category_ja": "デザイン・図解",
+   "alternative_to": [
+    "Snagit"
+   ],
+   "official_url": "https://flameshot.org",
+   "github_url": "https://github.com/flameshot-org/flameshot",
+   "ossalt_url": "https://ossalt.jp/tools/flameshot/",
+   "license": "GPL-3.0",
+   "license_class": "copyleft",
+   "license_osi_approved": true,
+   "ja_ui": true,
+   "ja_docs": null,
+   "ja_evidence": {
+    "ui": "https://github.com/flameshot-org/flameshot/blob/HEAD/data/translations/Internationalization_ja.ts",
+    "docs": null
+   },
+   "docker": null,
+   "quick_start": null,
+   "stars": 32015,
+   "last_commit": "2026-12-24T07:51:31Z",
+   "releases_last_12_months": 5,
+   "contributors": 371,
+   "scorecard": 5.3,
+   "maintenance": {
+    "score": 95,
+    "band": "active",
+    "label": "活発"
+   }
+  },
+  {
    "id": "netbird",
    "name": "NetBird",
    "description_ja": "WireGuardを使った社内ネットワーク。端末を踏み台にせず接続できる。",
@@ -4029,40 +4063,6 @@
    }
   },
   {
-   "id": "flameshot",
-   "name": "Flameshot",
-   "description_ja": "範囲を選んで注釈を付けるスクリーンショット。Linuxで使いやすい。",
-   "category": "design",
-   "category_ja": "デザイン・図解",
-   "alternative_to": [
-    "Snagit"
-   ],
-   "official_url": "https://flameshot.org",
-   "github_url": "https://github.com/flameshot-org/flameshot",
-   "ossalt_url": "https://ossalt.jp/tools/flameshot/",
-   "license": "GPL-3.0",
-   "license_class": "copyleft",
-   "license_osi_approved": true,
-   "ja_ui": true,
-   "ja_docs": null,
-   "ja_evidence": {
-    "ui": "https://github.com/flameshot-org/flameshot/blob/HEAD/data/translations/Internationalization_ja.ts",
-    "docs": null
-   },
-   "docker": null,
-   "quick_start": null,
-   "stars": 31981,
-   "last_commit": "2026-12-19T20:45:48Z",
-   "releases_last_12_months": 5,
-   "contributors": 371,
-   "scorecard": 5.3,
-   "maintenance": {
-    "score": 87,
-    "band": "active",
-    "label": "活発"
-   }
-  },
-  {
    "id": "karakeep",
    "name": "Karakeep",
    "description_ja": "リンク・メモ・画像・PDFをまとめて保存するブックマーク管理アプリ。Pocketの代替として、ページ全文の保存、全文検索、リストの共同利用、AIによる自動タグ付け（ローカルモデルにも対応）ができる。Pocketなどからのインポートに対応し、ブラウザ拡張とiOS・Androidアプリもある。",
@@ -4087,10 +4087,10 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 31347,
-   "last_commit": "2026-12-21T03:50:18Z",
+   "stars": 31502,
+   "last_commit": "2026-12-25T09:58:10Z",
    "releases_last_12_months": 9,
-   "contributors": 223,
+   "contributors": 229,
    "scorecard": null,
    "maintenance": {
     "score": 100,
@@ -4218,10 +4218,10 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 30976,
-   "last_commit": "2026-12-21T23:55:29Z",
+   "stars": 31054,
+   "last_commit": "2026-12-25T22:01:55Z",
    "releases_last_12_months": 16,
-   "contributors": 856,
+   "contributors": 866,
    "scorecard": null,
    "maintenance": {
     "score": 100,
@@ -4324,10 +4324,10 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 30457,
-   "last_commit": "2026-12-21T23:25:56Z",
+   "stars": 30509,
+   "last_commit": "2026-12-24T17:40:18Z",
    "releases_last_12_months": 9,
-   "contributors": 823,
+   "contributors": 824,
    "scorecard": 5.6,
    "maintenance": {
     "score": 85,
@@ -4355,13 +4355,13 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 30242,
-   "last_commit": "2026-12-21T21:12:05Z",
+   "stars": 30276,
+   "last_commit": "2026-12-25T11:15:13Z",
    "releases_last_12_months": 40,
    "contributors": 508,
    "scorecard": 8.2,
    "maintenance": {
-    "score": 86,
+    "score": 94,
     "band": "active",
     "label": "活発"
    }
@@ -4592,10 +4592,10 @@
     "compose",
     "docker-run"
    ],
-   "stars": 28592,
-   "last_commit": "2026-12-21T15:42:36Z",
+   "stars": 28645,
+   "last_commit": "2026-12-25T07:46:52Z",
    "releases_last_12_months": 41,
-   "contributors": 338,
+   "contributors": 340,
    "scorecard": 4.6,
    "maintenance": {
     "score": 100,
@@ -4660,15 +4660,15 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 27684,
+   "stars": 27807,
    "last_commit": "2026-12-21T12:13:34Z",
    "releases_last_12_months": 0,
    "contributors": 58,
    "scorecard": null,
    "maintenance": {
-    "score": 80,
-    "band": "active",
-    "label": "活発"
+    "score": 74,
+    "band": "steady",
+    "label": "安定"
    }
   },
   {
@@ -4830,10 +4830,10 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 26732,
-   "last_commit": "2026-12-21T23:42:26Z",
+   "stars": 26779,
+   "last_commit": "2026-12-25T17:11:27Z",
    "releases_last_12_months": 59,
-   "contributors": 684,
+   "contributors": 686,
    "scorecard": null,
    "maintenance": {
     "score": 85,
@@ -4867,7 +4867,7 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 26586,
+   "stars": 26585,
    "last_commit": "2026-05-18T16:05:00Z",
    "releases_last_12_months": 0,
    "contributors": 265,
@@ -5052,6 +5052,40 @@
    }
   },
   {
+   "id": "handbrake",
+   "name": "HandBrake",
+   "description_ja": "Adobe Media Encoderの代わりに使える、動画の変換ソフト。用途別のプリセットが多く、スマホ向けやWeb向けの形式に手軽に変換できる。",
+   "category": "video",
+   "category_ja": "ビデオ会議・配信",
+   "alternative_to": [
+    "Adobe Media Encoder"
+   ],
+   "official_url": "https://handbrake.fr",
+   "github_url": "https://github.com/HandBrake/HandBrake",
+   "ossalt_url": "https://ossalt.jp/tools/handbrake/",
+   "license": "GPL-2.0",
+   "license_class": "copyleft",
+   "license_osi_approved": true,
+   "ja_ui": true,
+   "ja_docs": null,
+   "ja_evidence": {
+    "ui": "https://github.com/HandBrake/HandBrake/blob/HEAD/gtk/po/ja.po",
+    "docs": null
+   },
+   "docker": null,
+   "quick_start": null,
+   "stars": 25558,
+   "last_commit": "2026-12-24T15:58:49Z",
+   "releases_last_12_months": 4,
+   "contributors": 179,
+   "scorecard": 5.5,
+   "maintenance": {
+    "score": 95,
+    "band": "active",
+    "label": "活発"
+   }
+  },
+  {
    "id": "navidrome",
    "name": "Navidrome",
    "description_ja": "Spotifyのように、自分の音楽ファイルを配信できる音楽サーバー。軽く動き、Subsonicに対応したスマホのアプリから、外出先でも聴ける。",
@@ -5088,35 +5122,35 @@
    }
   },
   {
-   "id": "handbrake",
-   "name": "HandBrake",
-   "description_ja": "Adobe Media Encoderの代わりに使える、動画の変換ソフト。用途別のプリセットが多く、スマホ向けやWeb向けの形式に手軽に変換できる。",
-   "category": "video",
-   "category_ja": "ビデオ会議・配信",
+   "id": "nocobase",
+   "name": "NocoBase",
+   "description_ja": "AI搭載のノーコード業務システム基盤。プラグイン型の拡張性で、社内の業務アプリを素早く構築できる。",
+   "category": "database",
+   "category_ja": "データベース・表作成",
    "alternative_to": [
-    "Adobe Media Encoder"
+    "Airtable"
    ],
-   "official_url": "https://handbrake.fr",
-   "github_url": "https://github.com/HandBrake/HandBrake",
-   "ossalt_url": "https://ossalt.jp/tools/handbrake/",
-   "license": "GPL-2.0",
-   "license_class": "copyleft",
-   "license_osi_approved": true,
+   "official_url": "https://www.nocobase.com",
+   "github_url": "https://github.com/nocobase/nocobase",
+   "ossalt_url": "https://ossalt.jp/tools/nocobase/",
+   "license": "NocoBase License",
+   "license_class": "source-available",
+   "license_osi_approved": false,
    "ja_ui": true,
-   "ja_docs": null,
+   "ja_docs": "official",
    "ja_evidence": {
-    "ui": "https://github.com/HandBrake/HandBrake/blob/HEAD/gtk/po/ja.po",
-    "docs": null
+    "ui": "https://github.com/nocobase/nocobase/blob/HEAD/packages/libs/audit/src/locales/ja-JP.ts",
+    "docs": "https://github.com/nocobase/nocobase/blob/HEAD/README.ja-JP.md"
    },
-   "docker": null,
+   "docker": true,
    "quick_start": null,
-   "stars": 25476,
-   "last_commit": "2026-12-21T21:33:26Z",
-   "releases_last_12_months": 4,
-   "contributors": 179,
-   "scorecard": 5.4,
+   "stars": 25388,
+   "last_commit": "2026-12-25T22:14:26Z",
+   "releases_last_12_months": 199,
+   "contributors": 18,
+   "scorecard": 4.5,
    "maintenance": {
-    "score": 95,
+    "score": 97,
     "band": "active",
     "label": "活発"
    }
@@ -5153,40 +5187,6 @@
    }
   },
   {
-   "id": "nocobase",
-   "name": "NocoBase",
-   "description_ja": "AI搭載のノーコード業務システム基盤。プラグイン型の拡張性で、社内の業務アプリを素早く構築できる。",
-   "category": "database",
-   "category_ja": "データベース・表作成",
-   "alternative_to": [
-    "Airtable"
-   ],
-   "official_url": "https://www.nocobase.com",
-   "github_url": "https://github.com/nocobase/nocobase",
-   "ossalt_url": "https://ossalt.jp/tools/nocobase/",
-   "license": "NocoBase License",
-   "license_class": "source-available",
-   "license_osi_approved": false,
-   "ja_ui": true,
-   "ja_docs": "official",
-   "ja_evidence": {
-    "ui": "https://github.com/nocobase/nocobase/blob/HEAD/packages/libs/audit/src/locales/ja-JP.ts",
-    "docs": "https://github.com/nocobase/nocobase/blob/HEAD/README.ja-JP.md"
-   },
-   "docker": true,
-   "quick_start": null,
-   "stars": 25326,
-   "last_commit": "2026-12-21T23:45:34Z",
-   "releases_last_12_months": 197,
-   "contributors": 18,
-   "scorecard": 4.5,
-   "maintenance": {
-    "score": 77,
-    "band": "steady",
-    "label": "安定"
-   }
-  },
-  {
    "id": "temporal",
    "name": "Temporal",
    "description_ja": "長い時間かかる処理を、途中で失敗しても確実に最後まで実行するための基盤。処理の状態を記録しておき、障害のあとも続きから再開できる。開発者向け。",
@@ -5208,13 +5208,50 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 25202,
-   "last_commit": "2026-12-21T23:44:21Z",
+   "stars": 25274,
+   "last_commit": "2026-12-25T17:22:04Z",
    "releases_last_12_months": 38,
    "contributors": 343,
-   "scorecard": 6,
+   "scorecard": 6.7,
    "maintenance": {
     "score": 85,
+    "band": "active",
+    "label": "活発"
+   }
+  },
+  {
+   "id": "super-productivity",
+   "name": "Super Productivity",
+   "description_ja": "サブタスク・タグ・カンバン・タイムボックス・時間記録を備えた、ToDoアプリ。JiraやGitHub、GitLab、Linearなどの課題と連携できる。データは端末に置く設計で、アカウントは不要。デスクトップ・モバイル・Webで使え、同期はDropbox・WebDAV・暗号化した同期サーバー（セルフホスト可）から選ぶ。TodoistなどのToDoアプリの代わりに使える。",
+   "category": "project",
+   "category_ja": "プロジェクト管理",
+   "alternative_to": [
+    "Todoist"
+   ],
+   "official_url": "https://super-productivity.com",
+   "github_url": "https://github.com/super-productivity/super-productivity",
+   "ossalt_url": "https://ossalt.jp/tools/super-productivity/",
+   "license": "MIT",
+   "license_class": "permissive",
+   "license_osi_approved": true,
+   "ja_ui": true,
+   "ja_docs": null,
+   "ja_evidence": {
+    "ui": "https://github.com/super-productivity/super-productivity/blob/HEAD/src/assets/i18n/ja.json",
+    "docs": null
+   },
+   "docker": true,
+   "quick_start": [
+    "compose",
+    "helm"
+   ],
+   "stars": 24936,
+   "last_commit": "2026-12-25T21:34:48Z",
+   "releases_last_12_months": 68,
+   "contributors": 611,
+   "scorecard": null,
+   "maintenance": {
+    "score": 92,
     "band": "active",
     "label": "活発"
    }
@@ -5248,43 +5285,6 @@
    "scorecard": 8.9,
    "maintenance": {
     "score": 85,
-    "band": "active",
-    "label": "活発"
-   }
-  },
-  {
-   "id": "super-productivity",
-   "name": "Super Productivity",
-   "description_ja": "サブタスク・タグ・カンバン・タイムボックス・時間記録を備えた、ToDoアプリ。JiraやGitHub、GitLab、Linearなどの課題と連携できる。データは端末に置く設計で、アカウントは不要。デスクトップ・モバイル・Webで使え、同期はDropbox・WebDAV・暗号化した同期サーバー（セルフホスト可）から選ぶ。TodoistなどのToDoアプリの代わりに使える。",
-   "category": "project",
-   "category_ja": "プロジェクト管理",
-   "alternative_to": [
-    "Todoist"
-   ],
-   "official_url": "https://super-productivity.com",
-   "github_url": "https://github.com/super-productivity/super-productivity",
-   "ossalt_url": "https://ossalt.jp/tools/super-productivity/",
-   "license": "MIT",
-   "license_class": "permissive",
-   "license_osi_approved": true,
-   "ja_ui": true,
-   "ja_docs": null,
-   "ja_evidence": {
-    "ui": "https://github.com/super-productivity/super-productivity/blob/HEAD/src/assets/i18n/ja.json",
-    "docs": null
-   },
-   "docker": true,
-   "quick_start": [
-    "compose",
-    "helm"
-   ],
-   "stars": 24839,
-   "last_commit": "2026-12-21T22:37:39Z",
-   "releases_last_12_months": 68,
-   "contributors": 607,
-   "scorecard": null,
-   "maintenance": {
-    "score": 100,
     "band": "active",
     "label": "活発"
    }
@@ -5477,8 +5477,8 @@
    "quick_start": [
     "docker-run"
    ],
-   "stars": 24085,
-   "last_commit": "2026-12-20T01:18:18Z",
+   "stars": 24119,
+   "last_commit": "2026-12-23T05:27:08Z",
    "releases_last_12_months": 0,
    "contributors": 28,
    "scorecard": 4.4,
@@ -5614,13 +5614,13 @@
    "quick_start": [
     "docker-run"
    ],
-   "stars": 23471,
-   "last_commit": "2026-12-21T22:25:06Z",
+   "stars": 23512,
+   "last_commit": "2026-12-25T19:49:35Z",
    "releases_last_12_months": 92,
    "contributors": 194,
    "scorecard": null,
    "maintenance": {
-    "score": 85,
+    "score": 92,
     "band": "active",
     "label": "活発"
    }
@@ -5816,9 +5816,9 @@
    "quick_start": [
     "docker-run"
    ],
-   "stars": 21401,
-   "last_commit": "2026-12-21T18:29:32Z",
-   "releases_last_12_months": 430,
+   "stars": 21400,
+   "last_commit": "2026-12-25T19:02:49Z",
+   "releases_last_12_months": 436,
    "contributors": 351,
    "scorecard": 6.9,
    "maintenance": {
@@ -5850,9 +5850,9 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 21196,
-   "last_commit": "2026-12-21T20:00:19Z",
-   "releases_last_12_months": 522,
+   "stars": 21202,
+   "last_commit": "2026-12-25T21:28:15Z",
+   "releases_last_12_months": 536,
    "contributors": 354,
    "scorecard": 5.2,
    "maintenance": {
@@ -6046,13 +6046,13 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 19191,
-   "last_commit": "2026-12-21T18:37:01Z",
-   "releases_last_12_months": 469,
-   "contributors": 189,
+   "stars": 19255,
+   "last_commit": "2026-12-25T15:41:03Z",
+   "releases_last_12_months": 467,
+   "contributors": 192,
    "scorecard": null,
    "maintenance": {
-    "score": 85,
+    "score": 92,
     "band": "active",
     "label": "活発"
    }
@@ -6295,6 +6295,42 @@
    }
   },
   {
+   "id": "libretranslate",
+   "name": "LibreTranslate",
+   "description_ja": "自前で動かす機械翻訳。外部APIに文章を送らずに翻訳できる。",
+   "category": "translation",
+   "category_ja": "翻訳",
+   "alternative_to": [
+    "DeepL"
+   ],
+   "official_url": "https://libretranslate.com",
+   "github_url": "https://github.com/LibreTranslate/LibreTranslate",
+   "ossalt_url": "https://ossalt.jp/tools/libretranslate/",
+   "license": "AGPL-3.0",
+   "license_class": "network-copyleft",
+   "license_osi_approved": true,
+   "ja_ui": true,
+   "ja_docs": null,
+   "ja_evidence": {
+    "ui": "https://github.com/LibreTranslate/LibreTranslate/blob/HEAD/libretranslate/locales/ja/meta.json",
+    "docs": null
+   },
+   "docker": true,
+   "quick_start": [
+    "compose"
+   ],
+   "stars": 18202,
+   "last_commit": "2026-12-22T18:40:25Z",
+   "releases_last_12_months": 10,
+   "contributors": 317,
+   "scorecard": null,
+   "maintenance": {
+    "score": 86,
+    "band": "active",
+    "label": "活発"
+   }
+  },
+  {
    "id": "mailspring",
    "name": "Mailspring",
    "description_ja": "デスクトップのメールクライアント。複数アカウントを1つにまとめられる。",
@@ -6329,42 +6365,6 @@
    }
   },
   {
-   "id": "libretranslate",
-   "name": "LibreTranslate",
-   "description_ja": "自前で動かす機械翻訳。外部APIに文章を送らずに翻訳できる。",
-   "category": "translation",
-   "category_ja": "翻訳",
-   "alternative_to": [
-    "DeepL"
-   ],
-   "official_url": "https://libretranslate.com",
-   "github_url": "https://github.com/LibreTranslate/LibreTranslate",
-   "ossalt_url": "https://ossalt.jp/tools/libretranslate/",
-   "license": "AGPL-3.0",
-   "license_class": "network-copyleft",
-   "license_osi_approved": true,
-   "ja_ui": true,
-   "ja_docs": null,
-   "ja_evidence": {
-    "ui": "https://github.com/LibreTranslate/LibreTranslate/blob/HEAD/libretranslate/locales/ja/meta.json",
-    "docs": null
-   },
-   "docker": true,
-   "quick_start": [
-    "compose"
-   ],
-   "stars": 18108,
-   "last_commit": "2026-12-14T17:38:13Z",
-   "releases_last_12_months": 10,
-   "contributors": 316,
-   "scorecard": null,
-   "maintenance": {
-    "score": 86,
-    "band": "active",
-    "label": "活発"
-   }
-  },
-  {
    "id": "coder-oss",
    "name": "Coder",
    "description_ja": "クラウド上に開発環境をセルフホストで立てるためのプラットフォーム。",
@@ -6387,9 +6387,9 @@
     "compose",
     "helm"
    ],
-   "stars": 17698,
-   "last_commit": "2026-12-21T23:43:26Z",
-   "releases_last_12_months": 175,
+   "stars": 17728,
+   "last_commit": "2026-12-25T22:18:07Z",
+   "releases_last_12_months": 181,
    "contributors": 308,
    "scorecard": 8.7,
    "maintenance": {
@@ -6449,9 +6449,9 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 17066,
-   "last_commit": "2026-12-21T08:11:01Z",
-   "releases_last_12_months": 46,
+   "stars": 17230,
+   "last_commit": "2026-12-22T12:32:52Z",
+   "releases_last_12_months": 45,
    "contributors": 59,
    "scorecard": 4.8,
    "maintenance": {
@@ -6585,13 +6585,13 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 16829,
-   "last_commit": "2026-12-21T21:12:33Z",
+   "stars": 16873,
+   "last_commit": "2026-12-25T22:18:41Z",
    "releases_last_12_months": 10,
-   "contributors": 514,
-   "scorecard": 7.2,
+   "contributors": 529,
+   "scorecard": 7.1,
    "maintenance": {
-    "score": 100,
+    "score": 92,
     "band": "active",
     "label": "活発"
    }
@@ -6748,10 +6748,10 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 16222,
-   "last_commit": "2026-12-18T16:15:03Z",
+   "stars": 16324,
+   "last_commit": "2026-12-25T18:01:23Z",
    "releases_last_12_months": 17,
-   "contributors": 100,
+   "contributors": 101,
    "scorecard": 7.3,
    "maintenance": {
     "score": 100,
@@ -6818,8 +6818,8 @@
    },
    "docker": null,
    "quick_start": null,
-   "stars": 16019,
-   "last_commit": "2026-12-21T19:47:38Z",
+   "stars": 16056,
+   "last_commit": "2026-12-22T03:29:27Z",
    "releases_last_12_months": 16,
    "contributors": 83,
    "scorecard": 1.6,
@@ -6852,11 +6852,11 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 15900,
-   "last_commit": "2026-12-21T20:20:24Z",
+   "stars": 15903,
+   "last_commit": "2026-12-25T20:55:29Z",
    "releases_last_12_months": 56,
-   "contributors": 1256,
-   "scorecard": 4.5,
+   "contributors": 1259,
+   "scorecard": 4.4,
    "maintenance": {
     "score": 92,
     "band": "active",
@@ -6917,7 +6917,7 @@
    "ja_ui": null,
    "ja_docs": null,
    "ja_evidence": null,
-   "docker": null,
+   "docker": true,
    "quick_start": null,
    "stars": 15751,
    "last_commit": "2026-12-21T21:09:35Z",
@@ -7088,9 +7088,9 @@
     "compose",
     "helm"
    ],
-   "stars": 15430,
+   "stars": 15440,
    "last_commit": "2026-12-21T13:00:34Z",
-   "releases_last_12_months": 122,
+   "releases_last_12_months": 121,
    "contributors": 62,
    "scorecard": 1.8,
    "maintenance": {
@@ -7119,7 +7119,7 @@
    "ja_evidence": null,
    "docker": null,
    "quick_start": null,
-   "stars": 15383,
+   "stars": 15396,
    "last_commit": "2025-11-14T06:33:38Z",
    "releases_last_12_months": 0,
    "contributors": 98,
@@ -7184,7 +7184,7 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 15341,
+   "stars": 15339,
    "last_commit": "2026-12-18T20:39:37Z",
    "releases_last_12_months": 104,
    "contributors": 51,
@@ -7252,12 +7252,12 @@
     "compose"
    ],
    "stars": 15268,
-   "last_commit": "2026-12-21T21:01:21Z",
-   "releases_last_12_months": 46,
-   "contributors": 275,
+   "last_commit": "2026-12-25T13:10:02Z",
+   "releases_last_12_months": 47,
+   "contributors": 279,
    "scorecard": 5.5,
    "maintenance": {
-    "score": 94,
+    "score": 100,
     "band": "active",
     "label": "活発"
    }
@@ -7294,6 +7294,39 @@
    }
   },
   {
+   "id": "kopia",
+   "name": "Kopia",
+   "description_ja": "暗号化されたスナップショットを取る。GUIとCLIの両方がある。",
+   "category": "backup",
+   "category_ja": "バックアップ",
+   "alternative_to": [
+    "Backblaze"
+   ],
+   "official_url": "https://kopia.io",
+   "github_url": "https://github.com/kopia/kopia",
+   "ossalt_url": "https://ossalt.jp/tools/kopia/",
+   "license": "Apache-2.0",
+   "license_class": "permissive",
+   "license_osi_approved": true,
+   "ja_ui": null,
+   "ja_docs": null,
+   "ja_evidence": null,
+   "docker": true,
+   "quick_start": [
+    "compose"
+   ],
+   "stars": 15180,
+   "last_commit": "2026-12-23T18:43:38Z",
+   "releases_last_12_months": 2,
+   "contributors": 177,
+   "scorecard": 6.9,
+   "maintenance": {
+    "score": 75,
+    "band": "steady",
+    "label": "安定"
+   }
+  },
+  {
    "id": "casdoor",
    "name": "Casdoor",
    "description_ja": "Oktaの代わりに使える、シングルサインオンとIDの管理の基盤。OAuth 2.0・OIDC・SAMLなどに対応し、管理画面で利用者やアプリの設定ができる。",
@@ -7327,39 +7360,6 @@
     "score": 94,
     "band": "active",
     "label": "活発"
-   }
-  },
-  {
-   "id": "kopia",
-   "name": "Kopia",
-   "description_ja": "暗号化されたスナップショットを取る。GUIとCLIの両方がある。",
-   "category": "backup",
-   "category_ja": "バックアップ",
-   "alternative_to": [
-    "Backblaze"
-   ],
-   "official_url": "https://kopia.io",
-   "github_url": "https://github.com/kopia/kopia",
-   "ossalt_url": "https://ossalt.jp/tools/kopia/",
-   "license": "Apache-2.0",
-   "license_class": "permissive",
-   "license_osi_approved": true,
-   "ja_ui": null,
-   "ja_docs": null,
-   "ja_evidence": null,
-   "docker": true,
-   "quick_start": [
-    "compose"
-   ],
-   "stars": 15146,
-   "last_commit": "2026-12-21T23:46:35Z",
-   "releases_last_12_months": 2,
-   "contributors": 176,
-   "scorecard": 6.8,
-   "maintenance": {
-    "score": 75,
-    "band": "steady",
-    "label": "安定"
    }
   },
   {
@@ -7486,15 +7486,15 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 14824,
-   "last_commit": "2026-12-18T12:53:37Z",
+   "stars": 14828,
+   "last_commit": "2026-12-23T08:33:12Z",
    "releases_last_12_months": 3,
    "contributors": 189,
    "scorecard": null,
    "maintenance": {
-    "score": 74,
-    "band": "steady",
-    "label": "安定"
+    "score": 87,
+    "band": "active",
+    "label": "活発"
    }
   },
   {
@@ -7552,10 +7552,10 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 14177,
-   "last_commit": "2026-12-21T18:31:45Z",
+   "stars": 14190,
+   "last_commit": "2026-12-24T21:52:54Z",
    "releases_last_12_months": 12,
-   "contributors": 2267,
+   "contributors": 2272,
    "scorecard": null,
    "maintenance": {
     "score": 92,
@@ -7823,11 +7823,11 @@
     "compose",
     "helm"
    ],
-   "stars": 13427,
-   "last_commit": "2026-12-21T22:54:04Z",
-   "releases_last_12_months": 180,
-   "contributors": 321,
-   "scorecard": 8.9,
+   "stars": 13445,
+   "last_commit": "2026-12-25T20:02:18Z",
+   "releases_last_12_months": 184,
+   "contributors": 322,
+   "scorecard": 8.6,
    "maintenance": {
     "score": 100,
     "band": "active",
@@ -8138,13 +8138,13 @@
    "ja_evidence": null,
    "docker": null,
    "quick_start": null,
-   "stars": 12029,
+   "stars": 12033,
    "last_commit": "2026-12-18T23:17:30Z",
-   "releases_last_12_months": 6,
+   "releases_last_12_months": 5,
    "contributors": 245,
    "scorecard": 4.3,
    "maintenance": {
-    "score": 100,
+    "score": 95,
     "band": "active",
     "label": "活発"
    }
@@ -8274,8 +8274,8 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 11549,
-   "last_commit": "2026-12-14T23:45:51Z",
+   "stars": 11561,
+   "last_commit": "2026-12-23T02:10:20Z",
    "releases_last_12_months": 5,
    "contributors": 136,
    "scorecard": null,
@@ -8323,6 +8323,37 @@
    }
   },
   {
+   "id": "mautic",
+   "name": "Mautic",
+   "description_ja": "HubSpotのマーケティングの機能の代わりに使える、マーケティングの自動化のツール。メールの配信、見込み客の行動の記録、条件に応じた自動の対応を1つで行える。",
+   "category": "marketing",
+   "category_ja": "マーケティング・フォーム",
+   "alternative_to": [
+    "HubSpot"
+   ],
+   "official_url": "https://www.mautic.org",
+   "github_url": "https://github.com/mautic/mautic",
+   "ossalt_url": "https://ossalt.jp/tools/mautic/",
+   "license": "GPL-3.0",
+   "license_class": "copyleft",
+   "license_osi_approved": true,
+   "ja_ui": null,
+   "ja_docs": null,
+   "ja_evidence": null,
+   "docker": true,
+   "quick_start": null,
+   "stars": 11283,
+   "last_commit": "2026-12-24T21:29:15Z",
+   "releases_last_12_months": 21,
+   "contributors": 538,
+   "scorecard": 6.4,
+   "maintenance": {
+    "score": 100,
+    "band": "active",
+    "label": "活発"
+   }
+  },
+  {
    "id": "mailpit",
    "name": "Mailpit",
    "description_ja": "開発中のメールを捕まえて確認するツール。送信内容をブラウザで見られる。",
@@ -8354,37 +8385,6 @@
    }
   },
   {
-   "id": "mautic",
-   "name": "Mautic",
-   "description_ja": "HubSpotのマーケティングの機能の代わりに使える、マーケティングの自動化のツール。メールの配信、見込み客の行動の記録、条件に応じた自動の対応を1つで行える。",
-   "category": "marketing",
-   "category_ja": "マーケティング・フォーム",
-   "alternative_to": [
-    "HubSpot"
-   ],
-   "official_url": "https://www.mautic.org",
-   "github_url": "https://github.com/mautic/mautic",
-   "ossalt_url": "https://ossalt.jp/tools/mautic/",
-   "license": "GPL-3.0",
-   "license_class": "copyleft",
-   "license_osi_approved": true,
-   "ja_ui": null,
-   "ja_docs": null,
-   "ja_evidence": null,
-   "docker": true,
-   "quick_start": null,
-   "stars": 11267,
-   "last_commit": "2026-12-21T23:03:28Z",
-   "releases_last_12_months": 21,
-   "contributors": 538,
-   "scorecard": 6.4,
-   "maintenance": {
-    "score": 100,
-    "band": "active",
-    "label": "活発"
-   }
-  },
-  {
    "id": "krita",
    "name": "Krita",
    "description_ja": "絵を描くことに特化した画像編集。筆圧とブラシを細かく設定できる。",
@@ -8407,8 +8407,8 @@
    },
    "docker": null,
    "quick_start": null,
-   "stars": 11023,
-   "last_commit": "2026-12-21T15:56:54Z",
+   "stars": 11056,
+   "last_commit": "2026-12-25T18:26:39Z",
    "releases_last_12_months": 0,
    "contributors": 688,
    "scorecard": 2.5,
@@ -8603,7 +8603,7 @@
    },
    "docker": null,
    "quick_start": null,
-   "stars": 10404,
+   "stars": 10411,
    "last_commit": "2026-12-18T15:57:20Z",
    "releases_last_12_months": 9,
    "contributors": 145,
@@ -8722,6 +8722,37 @@
    }
   },
   {
+   "id": "drawio",
+   "name": "draw.io",
+   "description_ja": "作図の定番。ファイルは端末に保存され、ブラウザだけで完結する。",
+   "category": "design",
+   "category_ja": "デザイン・図解",
+   "alternative_to": [
+    "Visio"
+   ],
+   "official_url": "https://www.drawio.com",
+   "github_url": "https://github.com/jgraph/drawio",
+   "ossalt_url": "https://ossalt.jp/tools/drawio/",
+   "license": "Apache-2.0（アイコン・図形の素材は別ライセンス）",
+   "license_class": "partial",
+   "license_osi_approved": null,
+   "ja_ui": null,
+   "ja_docs": null,
+   "ja_evidence": null,
+   "docker": true,
+   "quick_start": null,
+   "stars": 10037,
+   "last_commit": "2026-12-23T22:30:39Z",
+   "releases_last_12_months": 70,
+   "contributors": 4,
+   "scorecard": 3.4,
+   "maintenance": {
+    "score": 93,
+    "band": "active",
+    "label": "活発"
+   }
+  },
+  {
    "id": "kanboard",
    "name": "Kanboard",
    "description_ja": "軽量なカンバン。PHPだけで動くため、小さなサーバでも扱える。",
@@ -8754,37 +8785,6 @@
    "scorecard": 3.9,
    "maintenance": {
     "score": 92,
-    "band": "active",
-    "label": "活発"
-   }
-  },
-  {
-   "id": "drawio",
-   "name": "draw.io",
-   "description_ja": "作図の定番。ファイルは端末に保存され、ブラウザだけで完結する。",
-   "category": "design",
-   "category_ja": "デザイン・図解",
-   "alternative_to": [
-    "Visio"
-   ],
-   "official_url": "https://www.drawio.com",
-   "github_url": "https://github.com/jgraph/drawio",
-   "ossalt_url": "https://ossalt.jp/tools/drawio/",
-   "license": "Apache-2.0（アイコン・図形の素材は別ライセンス）",
-   "license_class": "partial",
-   "license_osi_approved": null,
-   "ja_ui": null,
-   "ja_docs": null,
-   "ja_evidence": null,
-   "docker": true,
-   "quick_start": null,
-   "stars": 9995,
-   "last_commit": "2026-12-21T18:33:48Z",
-   "releases_last_12_months": 68,
-   "contributors": 4,
-   "scorecard": 3.4,
-   "maintenance": {
-    "score": 93,
     "band": "active",
     "label": "活発"
    }
@@ -8911,13 +8911,13 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 9317,
-   "last_commit": "2026-12-21T11:31:47Z",
+   "stars": 9335,
+   "last_commit": "2026-12-24T14:27:23Z",
    "releases_last_12_months": 113,
-   "contributors": 289,
+   "contributors": 290,
    "scorecard": null,
    "maintenance": {
-    "score": 85,
+    "score": 92,
     "band": "active",
     "label": "活発"
    }
@@ -8981,15 +8981,15 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 9283,
-   "last_commit": "2026-12-21T19:12:03Z",
+   "stars": 9300,
+   "last_commit": "2026-12-25T07:40:51Z",
    "releases_last_12_months": 20,
-   "contributors": 1372,
+   "contributors": 1376,
    "scorecard": 4.2,
    "maintenance": {
-    "score": 80,
-    "band": "active",
-    "label": "活発"
+    "score": 79,
+    "band": "steady",
+    "label": "安定"
    }
   },
   {
@@ -9077,14 +9077,14 @@
    "docker": null,
    "quick_start": null,
    "stars": 9133,
-   "last_commit": "2026-12-21T18:22:47Z",
-   "releases_last_12_months": 61,
+   "last_commit": "2026-12-24T21:01:14Z",
+   "releases_last_12_months": 67,
    "contributors": 459,
    "scorecard": 6.7,
    "maintenance": {
-    "score": 79,
-    "band": "steady",
-    "label": "安定"
+    "score": 86,
+    "band": "active",
+    "label": "活発"
    }
   },
   {
@@ -9216,8 +9216,8 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 8859,
-   "last_commit": "2026-12-21T03:56:56Z",
+   "stars": 8857,
+   "last_commit": "2026-12-22T03:02:51Z",
    "releases_last_12_months": 52,
    "contributors": 696,
    "scorecard": 7.5,
@@ -9457,8 +9457,8 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 8149,
-   "last_commit": "2026-12-21T20:20:21Z",
+   "stars": 8156,
+   "last_commit": "2026-12-23T16:06:24Z",
    "releases_last_12_months": 8,
    "contributors": 149,
    "scorecard": null,
@@ -9555,15 +9555,15 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 7998,
-   "last_commit": "2026-12-21T03:51:38Z",
+   "stars": 7997,
+   "last_commit": "2026-12-24T22:08:38Z",
    "releases_last_12_months": 0,
    "contributors": 2297,
    "scorecard": 5.6,
    "maintenance": {
-    "score": 80,
-    "band": "active",
-    "label": "活発"
+    "score": 72,
+    "band": "steady",
+    "label": "安定"
    }
   },
   {
@@ -9823,10 +9823,10 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 7408,
-   "last_commit": "2026-12-21T22:36:30Z",
+   "stars": 7418,
+   "last_commit": "2026-12-22T22:54:26Z",
    "releases_last_12_months": 10,
-   "contributors": 57,
+   "contributors": 60,
    "scorecard": null,
    "maintenance": {
     "score": 92,
@@ -9890,7 +9890,7 @@
    "quick_start": [
     "docker-run"
    ],
-   "stars": 7228,
+   "stars": 7232,
    "last_commit": "2026-11-13T11:49:08Z",
    "releases_last_12_months": 4,
    "contributors": 22,
@@ -10527,6 +10527,41 @@
    }
   },
   {
+   "id": "zammad",
+   "name": "Zammad",
+   "description_ja": "問い合わせをメール・チャット・電話から一元管理する。権限設定が細かい。",
+   "category": "support",
+   "category_ja": "カスタマーサポート",
+   "alternative_to": [
+    "Zendesk",
+    "メールディーラー"
+   ],
+   "official_url": "https://zammad.com",
+   "github_url": "https://github.com/zammad/zammad",
+   "ossalt_url": "https://ossalt.jp/tools/zammad/",
+   "license": "AGPL-3.0",
+   "license_class": "network-copyleft",
+   "license_osi_approved": true,
+   "ja_ui": true,
+   "ja_docs": null,
+   "ja_evidence": {
+    "ui": "https://github.com/zammad/zammad/blob/HEAD/i18n/zammad.ja.po",
+    "docs": null
+   },
+   "docker": true,
+   "quick_start": null,
+   "stars": 6231,
+   "last_commit": "2026-12-23T22:58:55Z",
+   "releases_last_12_months": 108,
+   "contributors": 192,
+   "scorecard": 4.8,
+   "maintenance": {
+    "score": 72,
+    "band": "steady",
+    "label": "安定"
+   }
+  },
+  {
    "id": "weblate",
    "name": "Weblate",
    "description_ja": "ソフトウェアの多言語対応を進めるための翻訳管理プラットフォーム。",
@@ -10560,41 +10595,6 @@
     "score": 85,
     "band": "active",
     "label": "活発"
-   }
-  },
-  {
-   "id": "zammad",
-   "name": "Zammad",
-   "description_ja": "問い合わせをメール・チャット・電話から一元管理する。権限設定が細かい。",
-   "category": "support",
-   "category_ja": "カスタマーサポート",
-   "alternative_to": [
-    "Zendesk",
-    "メールディーラー"
-   ],
-   "official_url": "https://zammad.com",
-   "github_url": "https://github.com/zammad/zammad",
-   "ossalt_url": "https://ossalt.jp/tools/zammad/",
-   "license": "AGPL-3.0",
-   "license_class": "network-copyleft",
-   "license_osi_approved": true,
-   "ja_ui": true,
-   "ja_docs": null,
-   "ja_evidence": {
-    "ui": "https://github.com/zammad/zammad/blob/HEAD/i18n/zammad.ja.po",
-    "docs": null
-   },
-   "docker": true,
-   "quick_start": null,
-   "stars": 6222,
-   "last_commit": "2026-12-21T17:10:18Z",
-   "releases_last_12_months": 108,
-   "contributors": 191,
-   "scorecard": 4.8,
-   "maintenance": {
-    "score": 72,
-    "band": "steady",
-    "label": "安定"
    }
   },
   {
@@ -10689,7 +10689,7 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 5987,
+   "stars": 5993,
    "last_commit": "2026-12-13T15:32:57Z",
    "releases_last_12_months": null,
    "contributors": 357,
@@ -10787,10 +10787,10 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 5911,
-   "last_commit": "2026-12-21T18:31:01Z",
+   "stars": 5917,
+   "last_commit": "2026-12-24T10:25:39Z",
    "releases_last_12_months": 15,
-   "contributors": 66,
+   "contributors": 67,
    "scorecard": 5,
    "maintenance": {
     "score": 92,
@@ -10939,6 +10939,39 @@
    }
   },
   {
+   "id": "radicale",
+   "name": "Radicale",
+   "description_ja": "CalDAV/CardDAVの軽量サーバ。スマホ標準のカレンダー・連絡先から接続できる。",
+   "category": "office",
+   "category_ja": "オフィス・グループウェア",
+   "alternative_to": [
+    "Google Calendar"
+   ],
+   "official_url": "https://radicale.org",
+   "github_url": "https://github.com/Kozea/Radicale",
+   "ossalt_url": "https://ossalt.jp/tools/radicale/",
+   "license": "GPL-3.0",
+   "license_class": "copyleft",
+   "license_osi_approved": true,
+   "ja_ui": null,
+   "ja_docs": null,
+   "ja_evidence": null,
+   "docker": true,
+   "quick_start": [
+    "compose"
+   ],
+   "stars": 5344,
+   "last_commit": "2026-12-25T21:37:54Z",
+   "releases_last_12_months": 20,
+   "contributors": 209,
+   "scorecard": 6.5,
+   "maintenance": {
+    "score": 100,
+    "band": "active",
+    "label": "活発"
+   }
+  },
+  {
    "id": "greenshot",
    "name": "Greenshot",
    "description_ja": "Snagitの代わりに使える、Windows向けの軽い画面撮影ソフト。撮影してすぐに矢印や文字、ぼかしを入れられ、手順書づくりに向く。",
@@ -10968,39 +11001,6 @@
    "scorecard": 4.4,
    "maintenance": {
     "score": 92,
-    "band": "active",
-    "label": "活発"
-   }
-  },
-  {
-   "id": "radicale",
-   "name": "Radicale",
-   "description_ja": "CalDAV/CardDAVの軽量サーバ。スマホ標準のカレンダー・連絡先から接続できる。",
-   "category": "office",
-   "category_ja": "オフィス・グループウェア",
-   "alternative_to": [
-    "Google Calendar"
-   ],
-   "official_url": "https://radicale.org",
-   "github_url": "https://github.com/Kozea/Radicale",
-   "ossalt_url": "https://ossalt.jp/tools/radicale/",
-   "license": "GPL-3.0",
-   "license_class": "copyleft",
-   "license_osi_approved": true,
-   "ja_ui": null,
-   "ja_docs": null,
-   "ja_evidence": null,
-   "docker": true,
-   "quick_start": [
-    "compose"
-   ],
-   "stars": 5326,
-   "last_commit": "2026-12-21T19:06:36Z",
-   "releases_last_12_months": 19,
-   "contributors": 208,
-   "scorecard": 6.5,
-   "maintenance": {
-    "score": 100,
     "band": "active",
     "label": "活発"
    }
@@ -11063,8 +11063,8 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 5265,
-   "last_commit": "2026-12-21T23:16:22Z",
+   "stars": 5272,
+   "last_commit": "2026-12-25T21:43:44Z",
    "releases_last_12_months": null,
    "contributors": 1118,
    "scorecard": null,
@@ -11164,9 +11164,9 @@
     "compose",
     "helm"
    ],
-   "stars": 5162,
-   "last_commit": "2026-12-21T17:00:40Z",
-   "releases_last_12_months": 339,
+   "stars": 5170,
+   "last_commit": "2026-12-24T19:03:09Z",
+   "releases_last_12_months": 349,
    "contributors": 31,
    "scorecard": 5.5,
    "maintenance": {
@@ -11259,13 +11259,13 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 4895,
-   "last_commit": "2026-12-21T17:54:33Z",
+   "stars": 4902,
+   "last_commit": "2026-12-24T13:14:05Z",
    "releases_last_12_months": 64,
-   "contributors": 699,
+   "contributors": 700,
    "scorecard": null,
    "maintenance": {
-    "score": 85,
+    "score": 92,
     "band": "active",
     "label": "活発"
    }
@@ -11339,39 +11339,6 @@
    }
   },
   {
-   "id": "ackee",
-   "name": "Ackee",
-   "description_ja": "Googleアナリティクスの代わりに使える、Node.js製の小さなアクセス解析。訪問者を個人として追跡しない作りで、必要な数字だけをシンプルな画面で見られる。",
-   "category": "analytics",
-   "category_ja": "アクセス解析・プロダクト分析",
-   "alternative_to": [
-    "Google Analytics"
-   ],
-   "official_url": "https://ackee.electerious.com",
-   "github_url": "https://github.com/electerious/Ackee",
-   "ossalt_url": "https://ossalt.jp/tools/ackee/",
-   "license": "MIT",
-   "license_class": "permissive",
-   "license_osi_approved": true,
-   "ja_ui": null,
-   "ja_docs": null,
-   "ja_evidence": null,
-   "docker": true,
-   "quick_start": [
-    "compose"
-   ],
-   "stars": 4736,
-   "last_commit": "2026-12-20T09:11:58Z",
-   "releases_last_12_months": 6,
-   "contributors": 50,
-   "scorecard": 5,
-   "maintenance": {
-    "score": 85,
-    "band": "active",
-    "label": "活発"
-   }
-  },
-  {
    "id": "freescout",
    "name": "FreeScout",
    "description_ja": "メールを共有受信箱にまとめる。Help Scoutの代替として設計された。",
@@ -11395,13 +11362,46 @@
    },
    "docker": null,
    "quick_start": null,
-   "stars": 4735,
-   "last_commit": "2026-12-21T04:37:23Z",
+   "stars": 4744,
+   "last_commit": "2026-12-25T13:38:09Z",
    "releases_last_12_months": 56,
    "contributors": 123,
    "scorecard": null,
    "maintenance": {
     "score": 100,
+    "band": "active",
+    "label": "活発"
+   }
+  },
+  {
+   "id": "ackee",
+   "name": "Ackee",
+   "description_ja": "Googleアナリティクスの代わりに使える、Node.js製の小さなアクセス解析。訪問者を個人として追跡しない作りで、必要な数字だけをシンプルな画面で見られる。",
+   "category": "analytics",
+   "category_ja": "アクセス解析・プロダクト分析",
+   "alternative_to": [
+    "Google Analytics"
+   ],
+   "official_url": "https://ackee.electerious.com",
+   "github_url": "https://github.com/electerious/Ackee",
+   "ossalt_url": "https://ossalt.jp/tools/ackee/",
+   "license": "MIT",
+   "license_class": "permissive",
+   "license_osi_approved": true,
+   "ja_ui": null,
+   "ja_docs": null,
+   "ja_evidence": null,
+   "docker": true,
+   "quick_start": [
+    "compose"
+   ],
+   "stars": 4738,
+   "last_commit": "2026-12-20T09:11:58Z",
+   "releases_last_12_months": 6,
+   "contributors": 50,
+   "scorecard": 5,
+   "maintenance": {
+    "score": 85,
     "band": "active",
     "label": "活発"
    }
@@ -11606,6 +11606,39 @@
    }
   },
   {
+   "id": "frappe-crm",
+   "name": "Frappe CRM",
+   "description_ja": "商談・顧客・問い合わせを一元管理できる、シンプルな営業管理ツール。",
+   "category": "crm",
+   "category_ja": "CRM・営業",
+   "alternative_to": [
+    "Salesforce"
+   ],
+   "official_url": "https://frappe.io/crm",
+   "github_url": "https://github.com/frappe/crm",
+   "ossalt_url": "https://ossalt.jp/tools/frappe-crm/",
+   "license": "AGPL-3.0",
+   "license_class": "network-copyleft",
+   "license_osi_approved": true,
+   "ja_ui": null,
+   "ja_docs": null,
+   "ja_evidence": null,
+   "docker": true,
+   "quick_start": [
+    "compose"
+   ],
+   "stars": 4184,
+   "last_commit": "2026-12-25T10:03:20Z",
+   "releases_last_12_months": 117,
+   "contributors": 105,
+   "scorecard": null,
+   "maintenance": {
+    "score": 92,
+    "band": "active",
+    "label": "活発"
+   }
+  },
+  {
    "id": "tolgee",
    "name": "Tolgee",
    "description_ja": "アプリやWebサイトの翻訳文言を、画面上で編集しながら管理できる多言語化基盤。",
@@ -11634,39 +11667,6 @@
    "last_commit": "2026-12-22T22:22:00Z",
    "releases_last_12_months": 332,
    "contributors": 103,
-   "scorecard": null,
-   "maintenance": {
-    "score": 85,
-    "band": "active",
-    "label": "活発"
-   }
-  },
-  {
-   "id": "frappe-crm",
-   "name": "Frappe CRM",
-   "description_ja": "商談・顧客・問い合わせを一元管理できる、シンプルな営業管理ツール。",
-   "category": "crm",
-   "category_ja": "CRM・営業",
-   "alternative_to": [
-    "Salesforce"
-   ],
-   "official_url": "https://frappe.io/crm",
-   "github_url": "https://github.com/frappe/crm",
-   "ossalt_url": "https://ossalt.jp/tools/frappe-crm/",
-   "license": "AGPL-3.0",
-   "license_class": "network-copyleft",
-   "license_osi_approved": true,
-   "ja_ui": null,
-   "ja_docs": null,
-   "ja_evidence": null,
-   "docker": true,
-   "quick_start": [
-    "compose"
-   ],
-   "stars": 4167,
-   "last_commit": "2026-12-21T18:19:57Z",
-   "releases_last_12_months": 119,
-   "contributors": 104,
    "scorecard": null,
    "maintenance": {
     "score": 85,
@@ -11795,15 +11795,15 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 3900,
-   "last_commit": "2026-12-21T20:25:12Z",
+   "stars": 3901,
+   "last_commit": "2026-12-25T20:40:13Z",
    "releases_last_12_months": 4,
    "contributors": 123,
    "scorecard": null,
    "maintenance": {
-    "score": 75,
-    "band": "steady",
-    "label": "安定"
+    "score": 83,
+    "band": "active",
+    "label": "活発"
    }
   },
   {
@@ -11830,8 +11830,8 @@
    },
    "docker": null,
    "quick_start": null,
-   "stars": 3822,
-   "last_commit": "2026-12-21T21:04:40Z",
+   "stars": 3831,
+   "last_commit": "2026-12-25T14:16:14Z",
    "releases_last_12_months": 0,
    "contributors": 387,
    "scorecard": 4.9,
@@ -11864,11 +11864,11 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 3744,
-   "last_commit": "2026-12-21T13:48:12Z",
-   "releases_last_12_months": 38,
+   "stars": 3754,
+   "last_commit": "2026-12-25T21:15:38Z",
+   "releases_last_12_months": 42,
    "contributors": 71,
-   "scorecard": 4.6,
+   "scorecard": 4.8,
    "maintenance": {
     "score": 100,
     "band": "active",
@@ -11897,15 +11897,15 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 3587,
-   "last_commit": "2026-06-30T17:20:11Z",
+   "stars": 3588,
+   "last_commit": "2026-12-24T12:33:57Z",
    "releases_last_12_months": 0,
    "contributors": 24,
    "scorecard": 3.3,
    "maintenance": {
-    "score": 24,
-    "band": "stale",
-    "label": "停滞気味"
+    "score": 56,
+    "band": "check",
+    "label": "要確認"
    }
   },
   {
@@ -12061,7 +12061,7 @@
     "compose",
     "docker-run"
    ],
-   "stars": 3375,
+   "stars": 3378,
    "last_commit": "2026-11-30T18:44:22Z",
    "releases_last_12_months": 4,
    "contributors": 20,
@@ -12095,11 +12095,11 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 3325,
-   "last_commit": "2026-12-19T09:17:06Z",
+   "stars": 3337,
+   "last_commit": "2026-12-23T05:30:55Z",
    "releases_last_12_months": 8,
    "contributors": 127,
-   "scorecard": 5.4,
+   "scorecard": 5.3,
    "maintenance": {
     "score": 92,
     "band": "active",
@@ -12658,8 +12658,8 @@
    "ja_evidence": null,
    "docker": null,
    "quick_start": null,
-   "stars": 1474,
-   "last_commit": "2026-12-03T13:48:53Z",
+   "stars": 1478,
+   "last_commit": "2026-12-24T01:22:27Z",
    "releases_last_12_months": 0,
    "contributors": 32,
    "scorecard": 3.5,
@@ -12692,8 +12692,8 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 1356,
-   "last_commit": "2026-12-21T19:29:53Z",
+   "stars": 1359,
+   "last_commit": "2026-12-25T13:13:13Z",
    "releases_last_12_months": 59,
    "contributors": 335,
    "scorecard": 5.6,
@@ -12757,7 +12757,7 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 1169,
+   "stars": 1171,
    "last_commit": "2026-12-15T04:43:51Z",
    "releases_last_12_months": 3,
    "contributors": 80,
@@ -12788,7 +12788,7 @@
    "ja_evidence": null,
    "docker": null,
    "quick_start": null,
-   "stars": 1060,
+   "stars": 1067,
    "last_commit": "2026-09-27T09:09:04Z",
    "releases_last_12_months": 10,
    "contributors": 7,
@@ -12922,15 +12922,15 @@
    },
    "docker": null,
    "quick_start": null,
-   "stars": 850,
-   "last_commit": "2026-12-21T22:39:58Z",
+   "stars": 852,
+   "last_commit": "2026-12-25T16:05:50Z",
    "releases_last_12_months": 73,
    "contributors": 118,
    "scorecard": null,
    "maintenance": {
-    "score": 74,
-    "band": "steady",
-    "label": "安定"
+    "score": 85,
+    "band": "active",
+    "label": "活発"
    }
   },
   {
@@ -12992,8 +12992,8 @@
    "quick_start": [
     "docker-run"
    ],
-   "stars": 763,
-   "last_commit": "2026-12-08T01:42:34Z",
+   "stars": 764,
+   "last_commit": "2026-12-24T15:31:10Z",
    "releases_last_12_months": 8,
    "contributors": 18,
    "scorecard": null,
@@ -13065,9 +13065,9 @@
    "contributors": 14,
    "scorecard": 2.8,
    "maintenance": {
-    "score": 63,
-    "band": "steady",
-    "label": "安定"
+    "score": 55,
+    "band": "check",
+    "label": "要確認"
    }
   },
   {
@@ -13192,7 +13192,7 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 217,
+   "stars": 218,
    "last_commit": "2026-02-10T14:09:19Z",
    "releases_last_12_months": null,
    "contributors": null,
