@@ -10,7 +10,7 @@
  "repository": "https://github.com/noriyuki1113/awesome-oss-alternatives-ja",
  "null_means": "null は「取得できていない・確認できていない」という意味です。「非対応」「無い」という意味ではありません。",
  "disclaimer": "GitHubの公開データとリポジトリの自動調査に基づく参考情報で、正確さは保証しません。各ソフトウェアのライセンスは、このデータのライセンスとは別です。導入前に各プロジェクトの公式情報を確認してください。",
- "updated_at": "2026-12-30T23:12:48.575Z",
+ "updated_at": "2026-12-31T22:58:23.449Z",
  "count": 391,
  "tools": [
   {
@@ -74,10 +74,10 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 276671,
-   "last_commit": "2026-12-27T21:42:07Z",
+   "stars": 278570,
+   "last_commit": "2026-12-31T22:57:29Z",
    "releases_last_12_months": 84,
-   "contributors": 7934,
+   "contributors": 8347,
    "scorecard": null,
    "maintenance": {
     "score": 92,
@@ -242,8 +242,8 @@
     "compose",
     "docker-run"
    ],
-   "stars": 162252,
-   "last_commit": "2026-12-27T21:11:38Z",
+   "stars": 162621,
+   "last_commit": "2026-12-31T17:21:04Z",
    "releases_last_12_months": 47,
    "contributors": 899,
    "scorecard": null,
@@ -279,8 +279,8 @@
     "compose",
     "docker-run"
    ],
-   "stars": 157554,
-   "last_commit": "2026-12-27T00:23:53Z",
+   "stars": 157618,
+   "last_commit": "2026-12-31T20:53:51Z",
    "releases_last_12_months": 51,
    "contributors": 420,
    "scorecard": null,
@@ -313,9 +313,9 @@
    },
    "docker": null,
    "quick_start": null,
-   "stars": 153425,
-   "last_commit": "2026-12-27T17:46:43Z",
-   "releases_last_12_months": 70,
+   "stars": 154129,
+   "last_commit": "2026-12-31T22:21:33Z",
+   "releases_last_12_months": 69,
    "contributors": 369,
    "scorecard": null,
    "maintenance": {
@@ -414,8 +414,8 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 138201,
-   "last_commit": "2026-12-27T17:06:33Z",
+   "stars": 138406,
+   "last_commit": "2026-12-28T10:51:00Z",
    "releases_last_12_months": 1,
    "contributors": 382,
    "scorecard": 5.5,
@@ -585,10 +585,10 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 99705,
-   "last_commit": "2026-12-27T21:02:22Z",
+   "stars": 99966,
+   "last_commit": "2026-12-31T20:41:28Z",
    "releases_last_12_months": 33,
-   "contributors": 4566,
+   "contributors": 4632,
    "scorecard": null,
    "maintenance": {
     "score": 80,
@@ -621,9 +621,9 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 95982,
-   "last_commit": "2026-12-27T14:21:00Z",
-   "releases_last_12_months": 31,
+   "stars": 96135,
+   "last_commit": "2026-12-31T00:04:33Z",
+   "releases_last_12_months": 32,
    "contributors": 1190,
    "scorecard": null,
    "maintenance": {
@@ -898,10 +898,10 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 81227,
-   "last_commit": "2026-12-14T13:53:22Z",
-   "releases_last_12_months": 21,
-   "contributors": 357,
+   "stars": 81286,
+   "last_commit": "2026-12-30T16:53:10Z",
+   "releases_last_12_months": 22,
+   "contributors": 363,
    "scorecard": 5.9,
    "maintenance": {
     "score": 73,
@@ -968,8 +968,8 @@
    "quick_start": [
     "helm"
    ],
-   "stars": 80135,
-   "last_commit": "2026-12-19T16:10:13Z",
+   "stars": 80158,
+   "last_commit": "2026-12-31T17:49:19Z",
    "releases_last_12_months": 57,
    "contributors": 327,
    "scorecard": null,
@@ -1168,10 +1168,10 @@
    "quick_start": [
     "docker-run"
    ],
-   "stars": 73400,
-   "last_commit": "2026-12-27T18:16:59Z",
-   "releases_last_12_months": 17,
-   "contributors": 242,
+   "stars": 73630,
+   "last_commit": "2026-12-31T11:42:24Z",
+   "releases_last_12_months": 15,
+   "contributors": 244,
    "scorecard": null,
    "maintenance": {
     "score": 100,
@@ -1302,10 +1302,10 @@
    "quick_start": [
     "docker-run"
    ],
-   "stars": 68482,
-   "last_commit": "2026-12-27T15:23:32Z",
+   "stars": 68605,
+   "last_commit": "2026-12-31T21:52:07Z",
    "releases_last_12_months": 38,
-   "contributors": 1590,
+   "contributors": 1591,
    "scorecard": 8.8,
    "maintenance": {
     "score": 86,
@@ -1479,10 +1479,10 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 64737,
-   "last_commit": "2026-12-27T12:01:40Z",
+   "stars": 64890,
+   "last_commit": "2026-12-31T08:39:38Z",
    "releases_last_12_months": 26,
-   "contributors": 213,
+   "contributors": 215,
    "scorecard": null,
    "maintenance": {
     "score": 79,
@@ -1616,7 +1616,7 @@
    "ja_evidence": null,
    "docker": null,
    "quick_start": null,
-   "stars": 61631,
+   "stars": 61682,
    "last_commit": "2026-10-26T18:07:11Z",
    "releases_last_12_months": 61,
    "contributors": 45,
@@ -1683,10 +1683,10 @@
    "quick_start": [
     "docker-run"
    ],
-   "stars": 60342,
-   "last_commit": "2026-12-23T15:54:22Z",
+   "stars": 60387,
+   "last_commit": "2026-12-29T17:16:37Z",
    "releases_last_12_months": 62,
-   "contributors": 262,
+   "contributors": 261,
    "scorecard": null,
    "maintenance": {
     "score": 85,
@@ -1821,8 +1821,8 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 57701,
-   "last_commit": "2026-12-23T08:12:41Z",
+   "stars": 57705,
+   "last_commit": "2026-12-31T05:46:26Z",
    "releases_last_12_months": 4,
    "contributors": 125,
    "scorecard": null,
@@ -1855,11 +1855,11 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 56709,
-   "last_commit": "2026-12-27T20:22:04Z",
+   "stars": 56794,
+   "last_commit": "2026-12-31T22:40:27Z",
    "releases_last_12_months": 0,
-   "contributors": 4470,
-   "scorecard": 4.5,
+   "contributors": 4476,
+   "scorecard": 4.3,
    "maintenance": {
     "score": 56,
     "band": "check",
@@ -1886,7 +1886,7 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 56514,
+   "stars": 56636,
    "last_commit": "2026-12-11T11:43:49Z",
    "releases_last_12_months": 17,
    "contributors": 1216,
@@ -1953,10 +1953,10 @@
    },
    "docker": null,
    "quick_start": null,
-   "stars": 52823,
-   "last_commit": "2026-12-27T19:48:15Z",
+   "stars": 52868,
+   "last_commit": "2026-12-31T16:27:22Z",
    "releases_last_12_months": 25,
-   "contributors": 595,
+   "contributors": 598,
    "scorecard": 5.8,
    "maintenance": {
     "score": 92,
@@ -2051,11 +2051,11 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 51150,
-   "last_commit": "2026-12-27T21:39:14Z",
-   "releases_last_12_months": 178,
-   "contributors": 537,
-   "scorecard": 7.1,
+   "stars": 51197,
+   "last_commit": "2026-12-31T21:41:55Z",
+   "releases_last_12_months": 181,
+   "contributors": 539,
+   "scorecard": 7.2,
    "maintenance": {
     "score": 100,
     "band": "active",
@@ -2122,11 +2122,11 @@
     "compose",
     "docker-run"
    ],
-   "stars": 50924,
-   "last_commit": "2026-12-27T17:52:15Z",
+   "stars": 50962,
+   "last_commit": "2026-12-31T17:51:33Z",
    "releases_last_12_months": 21,
-   "contributors": 282,
-   "scorecard": 7.4,
+   "contributors": 290,
+   "scorecard": 7.5,
    "maintenance": {
     "score": 100,
     "band": "active",
@@ -2265,10 +2265,10 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 48235,
-   "last_commit": "2026-12-27T21:30:22Z",
+   "stars": 48250,
+   "last_commit": "2026-12-31T22:22:06Z",
    "releases_last_12_months": 1,
-   "contributors": 1212,
+   "contributors": 1213,
    "scorecard": 5.4,
    "maintenance": {
     "score": 80,
@@ -2514,6 +2514,40 @@
    }
   },
   {
+   "id": "jan",
+   "name": "Jan",
+   "description_ja": "端末内でモデルを動かすデスクトップアプリ。通信なしで使える。",
+   "category": "ai",
+   "category_ja": "AI・LLM基盤",
+   "alternative_to": [
+    "ChatGPT"
+   ],
+   "official_url": "https://jan.ai",
+   "github_url": "https://github.com/janhq/jan",
+   "ossalt_url": "https://ossalt.jp/tools/jan/",
+   "license": "Apache-2.0",
+   "license_class": "permissive",
+   "license_osi_approved": true,
+   "ja_ui": true,
+   "ja_docs": "official",
+   "ja_evidence": {
+    "ui": "https://github.com/janhq/jan/blob/HEAD/web-app/src/locales/ja/assistants.json",
+    "docs": "https://github.com/janhq/jan/blob/HEAD/README.ja.md"
+   },
+   "docker": null,
+   "quick_start": null,
+   "stars": 46996,
+   "last_commit": "2026-12-28T08:36:23Z",
+   "releases_last_12_months": 13,
+   "contributors": 193,
+   "scorecard": null,
+   "maintenance": {
+    "score": 65,
+    "band": "steady",
+    "label": "安定"
+   }
+  },
+  {
    "id": "milvus",
    "name": "Milvus",
    "description_ja": "Pineconeの代わりに使える、大規模向けのベクトルデータベース。役割ごとに部品を分けた分散構成を取れ、大量のベクトルの検索に向く。",
@@ -2544,40 +2578,6 @@
     "score": 74,
     "band": "steady",
     "label": "安定"
-   }
-  },
-  {
-   "id": "jan",
-   "name": "Jan",
-   "description_ja": "端末内でモデルを動かすデスクトップアプリ。通信なしで使える。",
-   "category": "ai",
-   "category_ja": "AI・LLM基盤",
-   "alternative_to": [
-    "ChatGPT"
-   ],
-   "official_url": "https://jan.ai",
-   "github_url": "https://github.com/janhq/jan",
-   "ossalt_url": "https://ossalt.jp/tools/jan/",
-   "license": "Apache-2.0",
-   "license_class": "permissive",
-   "license_osi_approved": true,
-   "ja_ui": true,
-   "ja_docs": "official",
-   "ja_evidence": {
-    "ui": "https://github.com/janhq/jan/blob/HEAD/web-app/src/locales/ja/assistants.json",
-    "docs": "https://github.com/janhq/jan/blob/HEAD/README.ja.md"
-   },
-   "docker": null,
-   "quick_start": null,
-   "stars": 46924,
-   "last_commit": "2026-11-23T07:01:13Z",
-   "releases_last_12_months": 13,
-   "contributors": 193,
-   "scorecard": null,
-   "maintenance": {
-    "score": 57,
-    "band": "check",
-    "label": "要確認"
    }
   },
   {
@@ -2669,10 +2669,10 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 46103,
-   "last_commit": "2026-12-27T21:39:07Z",
+   "stars": 46121,
+   "last_commit": "2026-12-31T22:36:27Z",
    "releases_last_12_months": 5,
-   "contributors": 380,
+   "contributors": 381,
    "scorecard": 3.5,
    "maintenance": {
     "score": 94,
@@ -2873,8 +2873,8 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 42013,
-   "last_commit": "2026-12-25T15:27:06Z",
+   "stars": 42158,
+   "last_commit": "2026-12-31T13:18:12Z",
    "releases_last_12_months": 27,
    "contributors": 414,
    "scorecard": 6.8,
@@ -2906,11 +2906,11 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 41804,
-   "last_commit": "2026-12-22T14:55:37Z",
+   "stars": 41867,
+   "last_commit": "2026-12-31T08:21:36Z",
    "releases_last_12_months": 1000,
    "contributors": 613,
-   "scorecard": 3.9,
+   "scorecard": 4,
    "maintenance": {
     "score": 65,
     "band": "steady",
@@ -3009,8 +3009,8 @@
     "compose",
     "helm"
    ],
-   "stars": 41426,
-   "last_commit": "2026-12-26T16:42:23Z",
+   "stars": 41437,
+   "last_commit": "2026-12-31T22:23:12Z",
    "releases_last_12_months": 25,
    "contributors": 390,
    "scorecard": 6.5,
@@ -3148,8 +3148,8 @@
    "ja_evidence": null,
    "docker": null,
    "quick_start": null,
-   "stars": 40238,
-   "last_commit": "2026-12-25T09:34:11Z",
+   "stars": 40243,
+   "last_commit": "2026-12-31T06:54:52Z",
    "releases_last_12_months": 34,
    "contributors": 372,
    "scorecard": 8.6,
@@ -3520,10 +3520,10 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 38276,
-   "last_commit": "2026-12-27T09:22:03Z",
+   "stars": 38445,
+   "last_commit": "2026-12-31T16:51:54Z",
    "releases_last_12_months": 3,
-   "contributors": 519,
+   "contributors": 522,
    "scorecard": 7.5,
    "maintenance": {
     "score": 74,
@@ -3588,11 +3588,11 @@
    },
    "docker": null,
    "quick_start": null,
-   "stars": 37934,
-   "last_commit": "2026-12-27T14:51:42Z",
-   "releases_last_12_months": 49,
-   "contributors": 604,
-   "scorecard": 6.7,
+   "stars": 37980,
+   "last_commit": "2026-12-31T22:46:20Z",
+   "releases_last_12_months": 53,
+   "contributors": 608,
+   "scorecard": 6.9,
    "maintenance": {
     "score": 100,
     "band": "active",
@@ -3720,10 +3720,10 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 35624,
-   "last_commit": "2026-12-27T16:25:53Z",
-   "releases_last_12_months": 26,
-   "contributors": 162,
+   "stars": 35655,
+   "last_commit": "2026-12-31T00:28:59Z",
+   "releases_last_12_months": 27,
+   "contributors": 180,
    "scorecard": null,
    "maintenance": {
     "score": 92,
@@ -3787,9 +3787,9 @@
     "compose",
     "helm"
    ],
-   "stars": 34527,
-   "last_commit": "2026-12-27T21:40:02Z",
-   "releases_last_12_months": 179,
+   "stars": 34615,
+   "last_commit": "2026-12-31T22:36:56Z",
+   "releases_last_12_months": 180,
    "contributors": 305,
    "scorecard": null,
    "maintenance": {
@@ -3952,9 +3952,9 @@
    },
    "docker": null,
    "quick_start": null,
-   "stars": 32788,
-   "last_commit": "2026-12-26T15:00:37Z",
-   "releases_last_12_months": 41,
+   "stars": 32815,
+   "last_commit": "2026-12-31T17:36:43Z",
+   "releases_last_12_months": 42,
    "contributors": 98,
    "scorecard": null,
    "maintenance": {
@@ -4151,9 +4151,9 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 31361,
-   "last_commit": "2026-12-23T21:19:12Z",
-   "releases_last_12_months": 42,
+   "stars": 31392,
+   "last_commit": "2026-12-31T17:54:38Z",
+   "releases_last_12_months": 44,
    "contributors": 2373,
    "scorecard": null,
    "maintenance": {
@@ -4454,7 +4454,7 @@
     "compose",
     "helm"
    ],
-   "stars": 29962,
+   "stars": 29988,
    "last_commit": "2026-12-25T21:08:18Z",
    "releases_last_12_months": 17,
    "contributors": 197,
@@ -4554,11 +4554,11 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 28939,
-   "last_commit": "2026-12-27T10:35:03Z",
+   "stars": 28946,
+   "last_commit": "2026-12-31T12:21:21Z",
    "releases_last_12_months": 2,
    "contributors": 558,
-   "scorecard": 6,
+   "scorecard": 6.1,
    "maintenance": {
     "score": 75,
     "band": "steady",
@@ -4629,9 +4629,9 @@
     "compose",
     "helm"
    ],
-   "stars": 28493,
-   "last_commit": "2026-12-23T15:43:56Z",
-   "releases_last_12_months": 236,
+   "stars": 28511,
+   "last_commit": "2026-12-30T18:24:50Z",
+   "releases_last_12_months": 235,
    "contributors": 158,
    "scorecard": 6.1,
    "maintenance": {
@@ -4669,6 +4669,42 @@
     "score": 74,
     "band": "steady",
     "label": "安定"
+   }
+  },
+  {
+   "id": "cap",
+   "name": "Cap",
+   "description_ja": "Loomの代わりに使える、画面録画の共有ツール。録画した動画をリンクで共有でき、動画の保存先を自分で選べる。",
+   "category": "video",
+   "category_ja": "ビデオ会議・配信",
+   "alternative_to": [
+    "Loom"
+   ],
+   "official_url": "https://cap.so",
+   "github_url": "https://github.com/CapSoftware/Cap",
+   "ossalt_url": "https://ossalt.jp/tools/cap/",
+   "license": "AGPL-3.0（一部のクレートはMIT）",
+   "license_class": "network-copyleft",
+   "license_osi_approved": true,
+   "ja_ui": true,
+   "ja_docs": null,
+   "ja_evidence": {
+    "ui": "https://github.com/CapSoftware/Cap/blob/HEAD/apps/desktop-gpui/locales/ja.toml",
+    "docs": null
+   },
+   "docker": true,
+   "quick_start": [
+    "compose"
+   ],
+   "stars": 27375,
+   "last_commit": "2026-12-31T22:41:42Z",
+   "releases_last_12_months": 26,
+   "contributors": 206,
+   "scorecard": null,
+   "maintenance": {
+    "score": 100,
+    "band": "active",
+    "label": "活発"
    }
   },
   {
@@ -4736,42 +4772,6 @@
    }
   },
   {
-   "id": "cap",
-   "name": "Cap",
-   "description_ja": "Loomの代わりに使える、画面録画の共有ツール。録画した動画をリンクで共有でき、動画の保存先を自分で選べる。",
-   "category": "video",
-   "category_ja": "ビデオ会議・配信",
-   "alternative_to": [
-    "Loom"
-   ],
-   "official_url": "https://cap.so",
-   "github_url": "https://github.com/CapSoftware/Cap",
-   "ossalt_url": "https://ossalt.jp/tools/cap/",
-   "license": "AGPL-3.0（一部のクレートはMIT）",
-   "license_class": "network-copyleft",
-   "license_osi_approved": true,
-   "ja_ui": true,
-   "ja_docs": null,
-   "ja_evidence": {
-    "ui": "https://github.com/CapSoftware/Cap/blob/HEAD/apps/desktop-gpui/locales/ja.toml",
-    "docs": null
-   },
-   "docker": true,
-   "quick_start": [
-    "compose"
-   ],
-   "stars": 27188,
-   "last_commit": "2026-12-27T20:46:16Z",
-   "releases_last_12_months": 26,
-   "contributors": 205,
-   "scorecard": null,
-   "maintenance": {
-    "score": 100,
-    "band": "active",
-    "label": "活発"
-   }
-  },
-  {
    "id": "jenkins",
    "name": "Jenkins",
    "description_ja": "CircleCIの代わりに使える、歴史の長いCI/CDのサーバー。プラグインがとても多く、ほとんどのビルドやデプロイの流れを自動化できる。設定の自由度が高い分、管理の手間も大きい。",
@@ -4794,10 +4794,10 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 26869,
-   "last_commit": "2026-12-27T09:02:22Z",
-   "releases_last_12_months": 80,
-   "contributors": 1269,
+   "stars": 26888,
+   "last_commit": "2026-12-31T21:39:46Z",
+   "releases_last_12_months": 79,
+   "contributors": 1276,
    "scorecard": 6.6,
    "maintenance": {
     "score": 85,
@@ -4902,10 +4902,10 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 26572,
-   "last_commit": "2026-12-25T09:29:43Z",
+   "stars": 26588,
+   "last_commit": "2026-12-31T10:44:31Z",
    "releases_last_12_months": 20,
-   "contributors": 1390,
+   "contributors": 1394,
    "scorecard": 8.1,
    "maintenance": {
     "score": 100,
@@ -5018,6 +5018,42 @@
    }
   },
   {
+   "id": "navidrome",
+   "name": "Navidrome",
+   "description_ja": "Spotifyのように、自分の音楽ファイルを配信できる音楽サーバー。軽く動き、Subsonicに対応したスマホのアプリから、外出先でも聴ける。",
+   "category": "files",
+   "category_ja": "ファイル管理・写真",
+   "alternative_to": [
+    "Spotify"
+   ],
+   "official_url": "https://www.navidrome.org",
+   "github_url": "https://github.com/navidrome/navidrome",
+   "ossalt_url": "https://ossalt.jp/tools/navidrome/",
+   "license": "GPL-3.0",
+   "license_class": "copyleft",
+   "license_osi_approved": true,
+   "ja_ui": true,
+   "ja_docs": null,
+   "ja_evidence": {
+    "ui": "https://github.com/navidrome/navidrome/blob/HEAD/resources/i18n/ja.json",
+    "docs": null
+   },
+   "docker": true,
+   "quick_start": [
+    "compose"
+   ],
+   "stars": 25693,
+   "last_commit": "2026-12-31T10:09:18Z",
+   "releases_last_12_months": 15,
+   "contributors": 288,
+   "scorecard": 5.2,
+   "maintenance": {
+    "score": 100,
+    "band": "active",
+    "label": "活発"
+   }
+  },
+  {
    "id": "handbrake",
    "name": "HandBrake",
    "description_ja": "Adobe Media Encoderの代わりに使える、動画の変換ソフト。用途別のプリセットが多く、スマホ向けやWeb向けの形式に手軽に変換できる。",
@@ -5047,42 +5083,6 @@
    "scorecard": 5.5,
    "maintenance": {
     "score": 95,
-    "band": "active",
-    "label": "活発"
-   }
-  },
-  {
-   "id": "navidrome",
-   "name": "Navidrome",
-   "description_ja": "Spotifyのように、自分の音楽ファイルを配信できる音楽サーバー。軽く動き、Subsonicに対応したスマホのアプリから、外出先でも聴ける。",
-   "category": "files",
-   "category_ja": "ファイル管理・写真",
-   "alternative_to": [
-    "Spotify"
-   ],
-   "official_url": "https://www.navidrome.org",
-   "github_url": "https://github.com/navidrome/navidrome",
-   "ossalt_url": "https://ossalt.jp/tools/navidrome/",
-   "license": "GPL-3.0",
-   "license_class": "copyleft",
-   "license_osi_approved": true,
-   "ja_ui": true,
-   "ja_docs": null,
-   "ja_evidence": {
-    "ui": "https://github.com/navidrome/navidrome/blob/HEAD/resources/i18n/ja.json",
-    "docs": null
-   },
-   "docker": true,
-   "quick_start": [
-    "compose"
-   ],
-   "stars": 25594,
-   "last_commit": "2026-12-27T10:08:34Z",
-   "releases_last_12_months": 15,
-   "contributors": 288,
-   "scorecard": 4.8,
-   "maintenance": {
-    "score": 100,
     "band": "active",
     "label": "活発"
    }
@@ -5175,7 +5175,7 @@
    "ja_evidence": null,
    "docker": null,
    "quick_start": null,
-   "stars": 25363,
+   "stars": 25374,
    "last_commit": "2026-12-26T06:46:31Z",
    "releases_last_12_months": 0,
    "contributors": 95,
@@ -5348,10 +5348,10 @@
    },
    "docker": null,
    "quick_start": null,
-   "stars": 24458,
-   "last_commit": "2026-12-27T19:10:50Z",
+   "stars": 24738,
+   "last_commit": "2026-12-31T11:55:50Z",
    "releases_last_12_months": null,
-   "contributors": 1643,
+   "contributors": 1647,
    "scorecard": null,
    "maintenance": {
     "score": null,
@@ -5382,11 +5382,11 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 24436,
-   "last_commit": "2026-12-21T00:40:51Z",
+   "stars": 24473,
+   "last_commit": "2026-12-31T11:59:52Z",
    "releases_last_12_months": 10,
    "contributors": 70,
-   "scorecard": 8,
+   "scorecard": 8.1,
    "maintenance": {
     "score": 85,
     "band": "active",
@@ -5645,10 +5645,10 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 22892,
-   "last_commit": "2026-12-27T16:11:03Z",
+   "stars": 22961,
+   "last_commit": "2026-12-31T14:28:39Z",
    "releases_last_12_months": 20,
-   "contributors": 173,
+   "contributors": 175,
    "scorecard": null,
    "maintenance": {
     "score": 92,
@@ -5715,7 +5715,7 @@
    },
    "docker": null,
    "quick_start": null,
-   "stars": 22619,
+   "stars": 22628,
    "last_commit": "2025-10-20T13:17:06Z",
    "releases_last_12_months": 0,
    "contributors": 262,
@@ -5749,9 +5749,9 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 22133,
-   "last_commit": "2026-12-27T04:53:13Z",
-   "releases_last_12_months": 261,
+   "stars": 22144,
+   "last_commit": "2026-12-31T18:14:18Z",
+   "releases_last_12_months": 262,
    "contributors": 456,
    "scorecard": 8,
    "maintenance": {
@@ -5893,6 +5893,37 @@
    }
   },
   {
+   "id": "uvdesk",
+   "name": "UVdesk",
+   "description_ja": "Zendeskの代わりに使える、問い合わせ管理のシステム。チケットの管理と、よくある質問を載せるナレッジベースを1つで提供する。",
+   "category": "support",
+   "category_ja": "カスタマーサポート",
+   "alternative_to": [
+    "Zendesk"
+   ],
+   "official_url": "https://www.uvdesk.com",
+   "github_url": "https://github.com/uvdesk/community-skeleton",
+   "ossalt_url": "https://ossalt.jp/tools/uvdesk/",
+   "license": "OSL-3.0",
+   "license_class": "network-copyleft",
+   "license_osi_approved": true,
+   "ja_ui": null,
+   "ja_docs": null,
+   "ja_evidence": null,
+   "docker": true,
+   "quick_start": null,
+   "stars": 19826,
+   "last_commit": "2026-10-07T09:36:25Z",
+   "releases_last_12_months": 0,
+   "contributors": 46,
+   "scorecard": 3.4,
+   "maintenance": {
+    "score": 36,
+    "band": "stale",
+    "label": "停滞気味"
+   }
+  },
+  {
    "id": "docker-mailserver",
    "name": "Docker Mailserver",
    "description_ja": "PostfixとDovecotをまとめたメールサーバ。設定ファイルとコマンドで管理する。",
@@ -5926,37 +5957,6 @@
    }
   },
   {
-   "id": "uvdesk",
-   "name": "UVdesk",
-   "description_ja": "Zendeskの代わりに使える、問い合わせ管理のシステム。チケットの管理と、よくある質問を載せるナレッジベースを1つで提供する。",
-   "category": "support",
-   "category_ja": "カスタマーサポート",
-   "alternative_to": [
-    "Zendesk"
-   ],
-   "official_url": "https://www.uvdesk.com",
-   "github_url": "https://github.com/uvdesk/community-skeleton",
-   "ossalt_url": "https://ossalt.jp/tools/uvdesk/",
-   "license": "OSL-3.0",
-   "license_class": "network-copyleft",
-   "license_osi_approved": true,
-   "ja_ui": null,
-   "ja_docs": null,
-   "ja_evidence": null,
-   "docker": true,
-   "quick_start": null,
-   "stars": 19800,
-   "last_commit": "2026-10-07T09:36:25Z",
-   "releases_last_12_months": 0,
-   "contributors": 46,
-   "scorecard": 3.4,
-   "maintenance": {
-    "score": 36,
-    "band": "stale",
-    "label": "停滞気味"
-   }
-  },
-  {
    "id": "audacity",
    "name": "Audacity",
    "description_ja": "Adobe Auditionの代わりに使える、音声の録音と編集のソフト。切り貼り、ノイズの除去、音量の調整などができ、ポッドキャストの編集にも使われる。",
@@ -5979,10 +5979,10 @@
    },
    "docker": null,
    "quick_start": null,
-   "stars": 19486,
-   "last_commit": "2026-12-27T12:17:06Z",
+   "stars": 19525,
+   "last_commit": "2026-12-31T16:14:22Z",
    "releases_last_12_months": 8,
-   "contributors": 325,
+   "contributors": 327,
    "scorecard": 4.8,
    "maintenance": {
     "score": 79,
@@ -6013,9 +6013,9 @@
     "compose",
     "docker-run"
    ],
-   "stars": 19418,
-   "last_commit": "2026-12-21T11:09:38Z",
-   "releases_last_12_months": 52,
+   "stars": 19443,
+   "last_commit": "2026-12-28T16:40:41Z",
+   "releases_last_12_months": 53,
    "contributors": 6,
    "scorecard": null,
    "maintenance": {
@@ -6082,9 +6082,9 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 19192,
-   "last_commit": "2026-12-27T04:33:28Z",
-   "releases_last_12_months": 27,
+   "stars": 19198,
+   "last_commit": "2026-12-31T04:32:19Z",
+   "releases_last_12_months": 26,
    "contributors": 244,
    "scorecard": 3.2,
    "maintenance": {
@@ -6353,7 +6353,7 @@
    },
    "docker": null,
    "quick_start": null,
-   "stars": 18150,
+   "stars": 18166,
    "last_commit": "2026-12-24T00:21:40Z",
    "releases_last_12_months": 24,
    "contributors": 323,
@@ -6483,8 +6483,8 @@
     "compose",
     "helm"
    ],
-   "stars": 17062,
-   "last_commit": "2026-12-27T20:50:09Z",
+   "stars": 17071,
+   "last_commit": "2026-12-31T10:41:54Z",
    "releases_last_12_months": 31,
    "contributors": 118,
    "scorecard": null,
@@ -6619,9 +6619,9 @@
    },
    "docker": null,
    "quick_start": null,
-   "stars": 16783,
-   "last_commit": "2026-12-23T10:38:31Z",
-   "releases_last_12_months": 17,
+   "stars": 16801,
+   "last_commit": "2026-12-31T15:41:12Z",
+   "releases_last_12_months": 16,
    "contributors": 88,
    "scorecard": 7.6,
    "maintenance": {
@@ -6650,11 +6650,45 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 16621,
+   "stars": 16659,
    "last_commit": "2026-12-26T01:54:04Z",
    "releases_last_12_months": 7,
    "contributors": 71,
-   "scorecard": 6.2,
+   "scorecard": 6.6,
+   "maintenance": {
+    "score": 100,
+    "band": "active",
+    "label": "活発"
+   }
+  },
+  {
+   "id": "zap",
+   "name": "OWASP ZAP",
+   "description_ja": "Burp Suiteの代わりに使える、Webアプリの脆弱性の検査ツール。自動のスキャンと手動の検査の両方ができ、CIに組み込んで定期的に検査することもできる。",
+   "category": "security",
+   "category_ja": "認証・パスワード管理",
+   "alternative_to": [
+    "Burp Suite"
+   ],
+   "official_url": "https://www.zaproxy.org",
+   "github_url": "https://github.com/zaproxy/zaproxy",
+   "ossalt_url": "https://ossalt.jp/tools/zap/",
+   "license": "Apache-2.0",
+   "license_class": "permissive",
+   "license_osi_approved": true,
+   "ja_ui": true,
+   "ja_docs": null,
+   "ja_evidence": {
+    "ui": "https://github.com/zaproxy/zaproxy/blob/HEAD/zap/src/main/dist/lang/Messages_ja_JP.properties",
+    "docs": null
+   },
+   "docker": true,
+   "quick_start": null,
+   "stars": 16621,
+   "last_commit": "2026-12-30T17:33:47Z",
+   "releases_last_12_months": 52,
+   "contributors": 288,
+   "scorecard": 6.8,
    "maintenance": {
     "score": 100,
     "band": "active",
@@ -6683,49 +6717,15 @@
    "quick_start": [
     "helm"
    ],
-   "stars": 16595,
-   "last_commit": "2026-12-23T14:33:41Z",
-   "releases_last_12_months": 50,
+   "stars": 16605,
+   "last_commit": "2026-12-31T15:06:26Z",
+   "releases_last_12_months": 49,
    "contributors": 729,
    "scorecard": 5.2,
    "maintenance": {
     "score": 65,
     "band": "steady",
     "label": "安定"
-   }
-  },
-  {
-   "id": "zap",
-   "name": "OWASP ZAP",
-   "description_ja": "Burp Suiteの代わりに使える、Webアプリの脆弱性の検査ツール。自動のスキャンと手動の検査の両方ができ、CIに組み込んで定期的に検査することもできる。",
-   "category": "security",
-   "category_ja": "認証・パスワード管理",
-   "alternative_to": [
-    "Burp Suite"
-   ],
-   "official_url": "https://www.zaproxy.org",
-   "github_url": "https://github.com/zaproxy/zaproxy",
-   "ossalt_url": "https://ossalt.jp/tools/zap/",
-   "license": "Apache-2.0",
-   "license_class": "permissive",
-   "license_osi_approved": true,
-   "ja_ui": true,
-   "ja_docs": null,
-   "ja_evidence": {
-    "ui": "https://github.com/zaproxy/zaproxy/blob/HEAD/zap/src/main/dist/lang/Messages_ja_JP.properties",
-    "docs": null
-   },
-   "docker": true,
-   "quick_start": null,
-   "stars": 16586,
-   "last_commit": "2026-12-23T17:02:20Z",
-   "releases_last_12_months": 52,
-   "contributors": 288,
-   "scorecard": 6.8,
-   "maintenance": {
-    "score": 100,
-    "band": "active",
-    "label": "活発"
    }
   },
   {
@@ -6987,10 +6987,10 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 15568,
-   "last_commit": "2026-12-15T07:01:51Z",
+   "stars": 15578,
+   "last_commit": "2026-12-30T09:14:47Z",
    "releases_last_12_months": 0,
-   "contributors": 99,
+   "contributors": 100,
    "scorecard": 4,
    "maintenance": {
     "score": 66,
@@ -7021,10 +7021,10 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 15485,
-   "last_commit": "2026-12-22T12:35:44Z",
+   "stars": 15489,
+   "last_commit": "2026-12-30T14:32:40Z",
    "releases_last_12_months": 26,
-   "contributors": 879,
+   "contributors": 882,
    "scorecard": 7.5,
    "maintenance": {
     "score": 92,
@@ -7315,8 +7315,8 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 15225,
-   "last_commit": "2026-12-21T04:33:30Z",
+   "stars": 15224,
+   "last_commit": "2026-12-29T18:32:22Z",
    "releases_last_12_months": 11,
    "contributors": 83,
    "scorecard": 4.8,
@@ -7351,9 +7351,9 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 15174,
-   "last_commit": "2026-12-27T16:37:17Z",
-   "releases_last_12_months": 480,
+   "stars": 15205,
+   "last_commit": "2026-12-29T09:41:32Z",
+   "releases_last_12_months": 477,
    "contributors": 336,
    "scorecard": null,
    "maintenance": {
@@ -7455,8 +7455,8 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 14997,
-   "last_commit": "2026-12-22T05:32:11Z",
+   "stars": 15005,
+   "last_commit": "2026-12-29T11:03:20Z",
    "releases_last_12_months": 0,
    "contributors": 82,
    "scorecard": 3.2,
@@ -7595,6 +7595,37 @@
    }
   },
   {
+   "id": "kratos",
+   "name": "Ory Kratos",
+   "description_ja": "Auth0の代わりに使える、ログインと利用者管理の部品。画面を持たず、登録・ログイン・パスワード再設定などの処理をAPIで提供する。画面は自分たちで作る。",
+   "category": "security",
+   "category_ja": "認証・パスワード管理",
+   "alternative_to": [
+    "Auth0"
+   ],
+   "official_url": "https://www.ory.sh/kratos/",
+   "github_url": "https://github.com/ory/kratos",
+   "ossalt_url": "https://ossalt.jp/tools/kratos/",
+   "license": "Apache-2.0",
+   "license_class": "permissive",
+   "license_osi_approved": true,
+   "ja_ui": null,
+   "ja_docs": null,
+   "ja_evidence": null,
+   "docker": true,
+   "quick_start": null,
+   "stars": 14071,
+   "last_commit": "2026-07-29T09:30:37Z",
+   "releases_last_12_months": 1,
+   "contributors": 247,
+   "scorecard": 6.2,
+   "maintenance": {
+    "score": 44,
+    "band": "check",
+    "label": "要確認"
+   }
+  },
+  {
    "id": "automatisch",
    "name": "Automatisch",
    "description_ja": "Zapierの代わりに使える、業務の自動化のツール。画面の操作で、複数のサービスをつなぐワークフローを作れる。自分のサーバーで動かせる。",
@@ -7625,37 +7656,6 @@
     "score": 12,
     "band": "stale",
     "label": "停滞気味"
-   }
-  },
-  {
-   "id": "kratos",
-   "name": "Ory Kratos",
-   "description_ja": "Auth0の代わりに使える、ログインと利用者管理の部品。画面を持たず、登録・ログイン・パスワード再設定などの処理をAPIで提供する。画面は自分たちで作る。",
-   "category": "security",
-   "category_ja": "認証・パスワード管理",
-   "alternative_to": [
-    "Auth0"
-   ],
-   "official_url": "https://www.ory.sh/kratos/",
-   "github_url": "https://github.com/ory/kratos",
-   "ossalt_url": "https://ossalt.jp/tools/kratos/",
-   "license": "Apache-2.0",
-   "license_class": "permissive",
-   "license_osi_approved": true,
-   "ja_ui": null,
-   "ja_docs": null,
-   "ja_evidence": null,
-   "docker": true,
-   "quick_start": null,
-   "stars": 14069,
-   "last_commit": "2026-07-29T09:30:37Z",
-   "releases_last_12_months": 1,
-   "contributors": 247,
-   "scorecard": 6.3,
-   "maintenance": {
-    "score": 44,
-    "band": "check",
-    "label": "要確認"
    }
   },
   {
@@ -7785,10 +7785,10 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 13531,
-   "last_commit": "2026-12-20T06:44:32Z",
+   "stars": 13537,
+   "last_commit": "2026-12-29T01:59:36Z",
    "releases_last_12_months": 11,
-   "contributors": 63,
+   "contributors": 72,
    "scorecard": null,
    "maintenance": {
     "score": 85,
@@ -7966,10 +7966,10 @@
     "compose",
     "helm"
    ],
-   "stars": 12830,
-   "last_commit": "2026-12-27T18:37:35Z",
-   "releases_last_12_months": 360,
-   "contributors": 324,
+   "stars": 12901,
+   "last_commit": "2026-12-31T21:16:41Z",
+   "releases_last_12_months": 368,
+   "contributors": 330,
    "scorecard": null,
    "maintenance": {
     "score": 100,
@@ -8038,10 +8038,10 @@
     "compose",
     "docker-run"
    ],
-   "stars": 12260,
-   "last_commit": "2026-12-27T06:05:51Z",
-   "releases_last_12_months": 15,
-   "contributors": 218,
+   "stars": 12286,
+   "last_commit": "2026-12-31T11:18:10Z",
+   "releases_last_12_months": 16,
+   "contributors": 219,
    "scorecard": null,
    "maintenance": {
     "score": 85,
@@ -8171,7 +8171,7 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 11920,
+   "stars": 11923,
    "last_commit": "2026-12-25T23:41:51Z",
    "releases_last_12_months": 6,
    "contributors": 106,
@@ -8311,7 +8311,7 @@
     "compose",
     "helm"
    ],
-   "stars": 11320,
+   "stars": 11387,
    "last_commit": "2026-12-08T14:05:26Z",
    "releases_last_12_months": 9,
    "contributors": 76,
@@ -8471,8 +8471,8 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 10791,
-   "last_commit": "2026-12-27T09:37:25Z",
+   "stars": 10810,
+   "last_commit": "2026-12-30T22:39:36Z",
    "releases_last_12_months": 15,
    "contributors": 98,
    "scorecard": null,
@@ -8570,10 +8570,10 @@
    "docker": true,
    "quick_start": null,
    "stars": 10425,
-   "last_commit": "2026-12-26T19:13:21Z",
-   "releases_last_12_months": 22,
-   "contributors": 470,
-   "scorecard": 7.1,
+   "last_commit": "2026-12-31T07:16:28Z",
+   "releases_last_12_months": 21,
+   "contributors": 473,
+   "scorecard": 7.2,
    "maintenance": {
     "score": 80,
     "band": "active",
@@ -8778,11 +8778,11 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 10027,
-   "last_commit": "2026-12-27T03:51:06Z",
+   "stars": 10032,
+   "last_commit": "2026-12-31T03:30:14Z",
    "releases_last_12_months": 12,
-   "contributors": 470,
-   "scorecard": 3.9,
+   "contributors": 471,
+   "scorecard": 5.2,
    "maintenance": {
     "score": 100,
     "band": "active",
@@ -8814,10 +8814,10 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 9908,
-   "last_commit": "2026-12-27T17:16:07Z",
-   "releases_last_12_months": 156,
-   "contributors": 337,
+   "stars": 9937,
+   "last_commit": "2026-12-31T12:20:51Z",
+   "releases_last_12_months": 157,
+   "contributors": 339,
    "scorecard": null,
    "maintenance": {
     "score": 85,
@@ -8878,11 +8878,11 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 9405,
+   "stars": 9407,
    "last_commit": "2026-12-10T17:55:50Z",
    "releases_last_12_months": 0,
    "contributors": 86,
-   "scorecard": 6.3,
+   "scorecard": 6.6,
    "maintenance": {
     "score": 75,
     "band": "steady",
@@ -9145,8 +9145,8 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 9108,
-   "last_commit": "2026-12-23T14:15:34Z",
+   "stars": 9105,
+   "last_commit": "2026-12-31T04:33:24Z",
    "releases_last_12_months": 8,
    "contributors": 70,
    "scorecard": null,
@@ -9252,10 +9252,10 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 8670,
-   "last_commit": "2026-12-27T18:48:14Z",
+   "stars": 8676,
+   "last_commit": "2026-12-31T10:00:50Z",
    "releases_last_12_months": 20,
-   "contributors": 335,
+   "contributors": 336,
    "scorecard": null,
    "maintenance": {
     "score": 80,
@@ -9357,10 +9357,10 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 8258,
-   "last_commit": "2026-12-26T05:53:05Z",
+   "stars": 8270,
+   "last_commit": "2026-12-31T17:58:45Z",
    "releases_last_12_months": 20,
-   "contributors": 280,
+   "contributors": 281,
    "scorecard": null,
    "maintenance": {
     "score": 85,
@@ -9690,11 +9690,11 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 7704,
-   "last_commit": "2026-12-26T23:17:24Z",
-   "releases_last_12_months": 36,
-   "contributors": 281,
-   "scorecard": 6.3,
+   "stars": 7713,
+   "last_commit": "2026-12-31T15:47:48Z",
+   "releases_last_12_months": 39,
+   "contributors": 280,
+   "scorecard": 6.4,
    "maintenance": {
     "score": 100,
     "band": "active",
@@ -9723,8 +9723,8 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 7635,
-   "last_commit": "2026-12-23T18:04:26Z",
+   "stars": 7642,
+   "last_commit": "2026-12-30T18:34:59Z",
    "releases_last_12_months": 9,
    "contributors": 45,
    "scorecard": 7.6,
@@ -9790,10 +9790,10 @@
    },
    "docker": null,
    "quick_start": null,
-   "stars": 7451,
-   "last_commit": "2026-12-26T23:05:37Z",
+   "stars": 7454,
+   "last_commit": "2026-12-31T19:58:11Z",
    "releases_last_12_months": 8,
-   "contributors": 99,
+   "contributors": 100,
    "scorecard": 6.9,
    "maintenance": {
     "score": 100,
@@ -9924,7 +9924,7 @@
     "compose"
    ],
    "stars": 7213,
-   "last_commit": "2026-12-27T00:24:31Z",
+   "last_commit": "2026-12-31T00:22:13Z",
    "releases_last_12_months": 0,
    "contributors": 88,
    "scorecard": null,
@@ -10016,11 +10016,11 @@
    "ja_evidence": null,
    "docker": null,
    "quick_start": null,
-   "stars": 6990,
-   "last_commit": "2026-12-27T21:32:40Z",
+   "stars": 7011,
+   "last_commit": "2026-12-31T05:45:54Z",
    "releases_last_12_months": 7,
-   "contributors": 71,
-   "scorecard": 3.8,
+   "contributors": 72,
+   "scorecard": 3.9,
    "maintenance": {
     "score": 100,
     "band": "active",
@@ -10059,6 +10059,37 @@
    }
   },
   {
+   "id": "piper",
+   "name": "Piper",
+   "description_ja": "ローカルで動く音声合成。日本語の音声も生成できる。",
+   "category": "ai",
+   "category_ja": "AI・LLM基盤",
+   "alternative_to": [
+    "Voicepeak"
+   ],
+   "official_url": "https://github.com/OHF-Voice/piper1-gpl",
+   "github_url": "https://github.com/OHF-Voice/piper1-gpl",
+   "ossalt_url": "https://ossalt.jp/tools/piper/",
+   "license": "GPL-3.0",
+   "license_class": "copyleft",
+   "license_osi_approved": true,
+   "ja_ui": null,
+   "ja_docs": null,
+   "ja_evidence": null,
+   "docker": true,
+   "quick_start": null,
+   "stars": 6858,
+   "last_commit": "2026-12-31T03:01:47Z",
+   "releases_last_12_months": 12,
+   "contributors": 56,
+   "scorecard": null,
+   "maintenance": {
+    "score": 85,
+    "band": "active",
+    "label": "活発"
+   }
+  },
+  {
    "id": "standard-notes",
    "name": "Standard Notes",
    "description_ja": "長期保存を重視したメモ。内容を平文のテキストとして取り出せる。",
@@ -10081,9 +10112,9 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 6784,
-   "last_commit": "2026-12-05T04:16:42Z",
-   "releases_last_12_months": 144,
+   "stars": 6793,
+   "last_commit": "2026-12-31T21:23:16Z",
+   "releases_last_12_months": 146,
    "contributors": 58,
    "scorecard": null,
    "maintenance": {
@@ -10150,37 +10181,6 @@
    "scorecard": null,
    "maintenance": {
     "score": 92,
-    "band": "active",
-    "label": "活発"
-   }
-  },
-  {
-   "id": "piper",
-   "name": "Piper",
-   "description_ja": "ローカルで動く音声合成。日本語の音声も生成できる。",
-   "category": "ai",
-   "category_ja": "AI・LLM基盤",
-   "alternative_to": [
-    "Voicepeak"
-   ],
-   "official_url": "https://github.com/OHF-Voice/piper1-gpl",
-   "github_url": "https://github.com/OHF-Voice/piper1-gpl",
-   "ossalt_url": "https://ossalt.jp/tools/piper/",
-   "license": "GPL-3.0",
-   "license_class": "copyleft",
-   "license_osi_approved": true,
-   "ja_ui": null,
-   "ja_docs": null,
-   "ja_evidence": null,
-   "docker": true,
-   "quick_start": null,
-   "stars": 6773,
-   "last_commit": "2026-12-26T18:46:36Z",
-   "releases_last_12_months": 11,
-   "contributors": 46,
-   "scorecard": null,
-   "maintenance": {
-    "score": 82,
     "band": "active",
     "label": "活発"
    }
@@ -10314,8 +10314,8 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 6491,
-   "last_commit": "2026-12-27T21:41:11Z",
+   "stars": 6524,
+   "last_commit": "2026-12-31T04:15:13Z",
    "releases_last_12_months": 15,
    "contributors": 216,
    "scorecard": null,
@@ -10756,9 +10756,9 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 5925,
-   "last_commit": "2026-12-25T01:22:53Z",
-   "releases_last_12_months": 40,
+   "stars": 5926,
+   "last_commit": "2026-12-30T09:07:11Z",
+   "releases_last_12_months": 41,
    "contributors": 137,
    "scorecard": 6.1,
    "maintenance": {
@@ -10856,7 +10856,7 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 5743,
+   "stars": 5745,
    "last_commit": "2026-12-01T21:55:40Z",
    "releases_last_12_months": 2,
    "contributors": 109,
@@ -10893,11 +10893,11 @@
     "compose",
     "helm"
    ],
-   "stars": 5447,
-   "last_commit": "2026-12-27T06:06:23Z",
-   "releases_last_12_months": 73,
-   "contributors": 641,
-   "scorecard": 6.3,
+   "stars": 5462,
+   "last_commit": "2026-12-31T21:25:28Z",
+   "releases_last_12_months": 74,
+   "contributors": 662,
+   "scorecard": 6.4,
    "maintenance": {
     "score": 85,
     "band": "active",
@@ -10927,9 +10927,9 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 5416,
-   "last_commit": "2026-12-27T19:15:15Z",
-   "releases_last_12_months": 43,
+   "stars": 5415,
+   "last_commit": "2026-12-31T20:49:17Z",
+   "releases_last_12_months": 42,
    "contributors": 40,
    "scorecard": null,
    "maintenance": {
@@ -11097,10 +11097,10 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 5236,
-   "last_commit": "2026-12-27T21:41:59Z",
+   "stars": 5242,
+   "last_commit": "2026-12-31T20:24:02Z",
    "releases_last_12_months": 37,
-   "contributors": 92,
+   "contributors": 93,
    "scorecard": 5.8,
    "maintenance": {
     "score": 92,
@@ -11226,10 +11226,10 @@
    "ja_evidence": null,
    "docker": null,
    "quick_start": null,
-   "stars": 4959,
-   "last_commit": "2026-12-27T20:54:43Z",
-   "releases_last_12_months": 60,
-   "contributors": 195,
+   "stars": 4960,
+   "last_commit": "2026-12-30T20:12:49Z",
+   "releases_last_12_months": 61,
+   "contributors": 197,
    "scorecard": 4.9,
    "maintenance": {
     "score": 100,
@@ -11327,11 +11327,11 @@
    },
    "docker": true,
    "quick_start": null,
-   "stars": 4850,
-   "last_commit": "2026-12-27T20:54:36Z",
+   "stars": 4872,
+   "last_commit": "2026-12-31T20:02:49Z",
    "releases_last_12_months": 0,
    "contributors": 2968,
-   "scorecard": 3.7,
+   "scorecard": 3.8,
    "maintenance": {
     "score": 67,
     "band": "steady",
@@ -11594,11 +11594,11 @@
    },
    "docker": null,
    "quick_start": null,
-   "stars": 4470,
-   "last_commit": "2026-12-27T17:24:17Z",
+   "stars": 4475,
+   "last_commit": "2026-12-30T16:05:10Z",
    "releases_last_12_months": 4,
    "contributors": 628,
-   "scorecard": 4.8,
+   "scorecard": 4.6,
    "maintenance": {
     "score": 94,
     "band": "active",
@@ -11694,10 +11694,10 @@
    "ja_evidence": null,
    "docker": true,
    "quick_start": null,
-   "stars": 4092,
-   "last_commit": "2026-12-15T17:31:54Z",
+   "stars": 4096,
+   "last_commit": "2026-12-31T15:07:17Z",
    "releases_last_12_months": 0,
-   "contributors": 105,
+   "contributors": 108,
    "scorecard": 5.9,
    "maintenance": {
     "score": 100,
@@ -12067,9 +12067,9 @@
    "contributors": 20,
    "scorecard": null,
    "maintenance": {
-    "score": 83,
-    "band": "active",
-    "label": "活発"
+    "score": 73,
+    "band": "steady",
+    "label": "安定"
    }
   },
   {
@@ -12230,11 +12230,11 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 2538,
-   "last_commit": "2026-12-26T15:15:39Z",
-   "releases_last_12_months": 8,
+   "stars": 2539,
+   "last_commit": "2026-12-28T01:15:11Z",
+   "releases_last_12_months": 9,
    "contributors": 98,
-   "scorecard": 5.1,
+   "scorecard": 6.1,
    "maintenance": {
     "score": 100,
     "band": "active",
@@ -12327,9 +12327,9 @@
    "quick_start": [
     "docker-run"
    ],
-   "stars": 2271,
-   "last_commit": "2026-12-23T13:53:43Z",
-   "releases_last_12_months": 27,
+   "stars": 2274,
+   "last_commit": "2026-12-30T23:44:11Z",
+   "releases_last_12_months": 28,
    "contributors": 49,
    "scorecard": null,
    "maintenance": {
@@ -12427,7 +12427,7 @@
    "quick_start": [
     "compose"
    ],
-   "stars": 2237,
+   "stars": 2238,
    "last_commit": "2026-10-30T15:57:54Z",
    "releases_last_12_months": 4,
    "contributors": 18,
@@ -12458,7 +12458,7 @@
    "ja_evidence": null,
    "docker": null,
    "quick_start": null,
-   "stars": 2234,
+   "stars": 2235,
    "last_commit": "2026-12-15T21:22:36Z",
    "releases_last_12_months": 0,
    "contributors": 107,
@@ -12820,7 +12820,7 @@
    "docker": true,
    "quick_start": null,
    "stars": 1028,
-   "last_commit": "2026-12-24T18:26:00Z",
+   "last_commit": "2026-12-28T14:49:32Z",
    "releases_last_12_months": 0,
    "contributors": 50,
    "scorecard": 6.1,
@@ -12960,7 +12960,7 @@
     "compose"
    ],
    "stars": 794,
-   "last_commit": "2026-12-25T09:54:54Z",
+   "last_commit": "2026-12-30T09:41:15Z",
    "releases_last_12_months": 4,
    "contributors": 300,
    "scorecard": 6.6,
